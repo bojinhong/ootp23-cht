@@ -82,6 +82,6 @@ OOTP 23 的執行檔裡其實藏著中文（簡體）語言，只是預設不顯
 大家如果對棒球有興趣，或是熟悉OOTP的遊戲內容，也煩請的大家一起來貢獻，想辦法弄出一個大家期盼已久的中文版 OOTP
 
 ## 舊流程
-早期版本把中文放在韓文欄位（`<KR>`、`korean.xml`、`*_korean`），再把遊戲語言切成韓文，現在已經不用了。[PROGRESS.md](PROGRESS.md) 是那時留下的翻譯紀錄。
+早期版本把中文放在韓文欄位（`<KR>`、`korean.xml`、`*_korean`），再把遊戲語言切成韓文，現在已經不用了。
 
 需要舊版檔案或完整說明，可以看 [舊版的最後一個 commit](https://github.com/bojinhong/ootp23-cht/tree/c3abc38)。
