@@ -10,6 +10,3 @@ ootp23_x64.exe
 # 本機用的處理腳本、譯名對照表與進度紀錄
 tools/
 PROGRESS.md
-
-# 介面翻譯的本機備份
-data/text/gui_translations_backup.xml
