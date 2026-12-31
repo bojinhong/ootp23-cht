@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""將 names.xml 的 <KR> 欄位改寫成 <EN> 的英文人名。
+"""將 names.xml 的 <CN> 欄位改寫成 <EN> 的英文人名。
 
 遊戲內建的 <CN> 人名是機翻結果，不堪使用（例：A.C. -> 交流電、Aad -> 廣告），
-所以人名字庫的做法是讓韓文欄位直接顯示英文原名。
+所以人名字庫的做法是讓中文欄位直接顯示英文原名。
 
 用法:
-    python3 tools/localize_names.py                     # temp/names.xml -> database/names.xml
+    python3 tools/localize_names.py                          # temp/names.xml -> data/database/names.xml
     python3 tools/localize_names.py IN.xml OUT.xml
-    python3 tools/localize_names.py --verify OUT.xml    # 只檢查，不寫檔
+    python3 tools/localize_names.py --verify [OUT.xml [IN.xml]]  # 只檢查，不寫檔；給 IN 才會比對其他欄位
+
+原始檔有少數記錄沒有 <CN>，會補上標籤（放在 <NL> 之前，沒有 <NL> 就放在 </N> 之前）。
 
 刻意採用逐行字串取代而非 XML 重新序列化：原檔的排版與實體跳脫必須原封不動，
 重新序列化除了製造無謂的差異，也有掉資料的風險。
@@ -18,17 +20,20 @@ import re
 import sys
 
 EN_RE = re.compile(r"<EN>(.*?)</EN>")
-KR_RE = re.compile(r"<KR>.*?</KR>")
-HANGUL_RE = re.compile(r"[가-힣ᄀ-ᇿ㄰-㆏]")
+CN_RE = re.compile(r"<CN>(.*?)</CN>")
+# 沒有 <CN> 的記錄要補在哪裡：語言欄位之後、<NL> 或 </N> 之前
+INSERT_RE = re.compile(r"(?=<NL>|</N>)")
+RECORD_RE = re.compile(r'<N nid="\d+"[^>]*>.*?</N>')
 
 DEFAULT_SRC = "temp/names.xml"
-DEFAULT_DST = "database/names.xml"
+DEFAULT_DST = "data/database/names.xml"
 
 
 def convert(src, dst):
     lines = 0
     rewritten = 0
     already = 0
+    added = 0
     anomalies = []
 
     tmp = dst + ".tmp"
@@ -36,19 +41,24 @@ def convert(src, dst):
          open(tmp, "w", encoding="utf-8", newline="") as fout:
         for lineno, line in enumerate(fin, 1):
             lines += 1
-            if "<KR>" not in line:
+            if not RECORD_RE.match(line):
                 fout.write(line)
                 continue
 
             en = EN_RE.search(line)
             if en is None:
-                # 有 KR 卻沒有 EN，沒有可靠的來源可用，原樣保留
+                # 沒有 EN 就沒有可靠的來源可用，原樣保留
                 anomalies.append(lineno)
                 fout.write(line)
                 continue
 
-            new_kr = "<KR>" + en.group(1) + "</KR>"
-            new_line, n = KR_RE.subn(lambda _m: new_kr, line, count=1)
+            new_cn = "<CN>" + en.group(1) + "</CN>"
+            if CN_RE.search(line) is None:
+                fout.write(INSERT_RE.sub(lambda _m: new_cn, line, count=1))
+                added += 1
+                continue
+
+            new_line = CN_RE.sub(lambda _m: new_cn, line, count=1)
             if new_line == line:
                 already += 1
             else:
@@ -61,47 +71,40 @@ def convert(src, dst):
     print(f"  總行數      : {lines}")
     print(f"  改寫記錄    : {rewritten}")
     print(f"  原本已相同  : {already}")
+    print(f"  補上 CN     : {added}")
     print(f"  異常(無 EN) : {len(anomalies)}"
           + (f" 行號 {anomalies[:10]}" if anomalies else ""))
-    return len(anomalies)
 
 
 def verify(path, src=None):
-    """檢查輸出檔：KR 全等於 EN、沒有殘留韓文，且其他欄位未被更動。"""
+    """檢查輸出檔：每筆都有 CN 且全等於 EN；有給原檔時，另檢查 CN 以外未被更動。"""
     with open(path, encoding="utf-8", newline="") as f:
         out = f.read()
 
-    records = re.findall(r'<N nid="\d+"[^>]*>.*?</N>', out)
+    records = RECORD_RE.findall(out)
     mismatched = 0
+    missing = 0
     for rec in records:
         en = EN_RE.search(rec)
-        kr = re.search(r"<KR>(.*?)</KR>", rec)
-        if en is None or kr is None or en.group(1) != kr.group(1):
+        cn = CN_RE.search(rec)
+        if cn is None:
+            missing += 1
+        elif en is None or en.group(1) != cn.group(1):
             mismatched += 1
-
-    hangul = len(HANGUL_RE.findall(out))
 
     print(f"檢查 {path}")
     print(f"  記錄數        : {len(records)}")
-    print(f"  KR != EN      : {mismatched}")
-    print(f"  殘留韓文字元  : {hangul}")
+    print(f"  CN != EN      : {mismatched}")
+    print(f"  沒有 CN 標籤  : {missing}")
 
-    ok = mismatched == 0 and hangul == 0
+    ok = bool(records) and mismatched == 0 and missing == 0
 
     if src:
         with open(src, encoding="utf-8", newline="") as f:
             original = f.read()
-        src_records = re.findall(r'<N nid="\d+"[^>]*>.*?</N>', original)
-        if len(src_records) != len(records):
-            print(f"  記錄數與原檔不符: 原檔 {len(src_records)}")
-            ok = False
-        else:
-            polluted = 0
-            for a, b in zip(src_records, records):
-                if KR_RE.sub("", a) != KR_RE.sub("", b):
-                    polluted += 1
-            print(f"  KR 以外欄位遭更動: {polluted}")
-            ok = ok and polluted == 0
+        same = CN_RE.sub("", original) == CN_RE.sub("", out)
+        print(f"  CN 以外的內容 : {'與原檔一致' if same else '與原檔不符'}")
+        ok = ok and same
 
     print("  結果          : " + ("PASS" if ok else "FAIL"))
     return ok

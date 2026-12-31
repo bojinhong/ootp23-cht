@@ -1,0 +1,2267 @@
+類型	id	欄位	英文原文	中文	備註
+NATION	3	name	Algeria	阿爾及利亞	
+NATION	3	dem	Algerian	阿爾及利亞人	
+NATION	6	name	Angola	安哥拉	
+NATION	6	dem	Angolan	安哥拉人	
+NATION	22	name	Bénin	貝南	
+NATION	22	dem	Béninois	貝南人	
+NATION	27	name	Botswana	波札那	
+NATION	27	dem	Motswana	波札那人	
+NATION	32	name	Burkina Faso	布吉納法索	
+NATION	32	dem	Burkinabé	布吉納法索人	
+NATION	33	name	Burundi	蒲隆地	
+NATION	33	dem	Burundian	蒲隆地人	
+NATION	35	name	Cameroon	喀麥隆	
+NATION	35	dem	Cameroonian	喀麥隆人	
+NATION	37	name	Cape Verde	維德角	
+NATION	37	dem	Cape Verdean	維德角人	
+NATION	39	name	Central African Republic	中非共和國	
+NATION	39	dem	Central African	中非人	
+NATION	40	name	Chad	查德	
+NATION	40	dem	Chadian	查德人	
+NATION	45	name	Comoros	葛摩	
+NATION	45	dem	Comoran	葛摩人	
+NATION	54	name	Djibouti	吉布地	
+NATION	54	dem	Djiboutian	吉布地人	
+NATION	59	name	Egypt	埃及	
+NATION	59	dem	Egyptian	埃及人	
+NATION	62	name	Equatorial Guinea	赤道幾內亞	
+NATION	62	dem	Equatoguinean	赤道幾內亞人	
+NATION	63	name	Eritrea	厄利垂亞	
+NATION	63	dem	Eritrean	厄利垂亞人	
+NATION	65	name	Ethiopia	衣索比亞	
+NATION	65	dem	Ethiopian	衣索比亞人	
+NATION	72	name	Gabon	加彭	
+NATION	72	dem	Gabonese	加彭人	
+NATION	75	name	Ghana	迦納	
+NATION	75	dem	Ghanaian	迦納人	
+NATION	81	name	Guinea	幾內亞	
+NATION	81	dem	Guinean	幾內亞人	
+NATION	82	name	Guinea-Bissau	幾內亞比索	
+NATION	82	dem	Bissau-Guinean	幾內亞比索人	
+NATION	96	name	Ivory Coast	象牙海岸	
+NATION	96	dem	Ivorian	象牙海岸人	
+NATION	101	name	Kenya	肯亞	
+NATION	101	dem	Kenyan	肯亞人	
+NATION	107	name	Lesotho	賴索托	
+NATION	107	dem	Mosotho	賴索托人	
+NATION	108	name	Liberia	賴比瑞亞	
+NATION	108	dem	Liberian	賴比瑞亞人	
+NATION	109	name	Libya	利比亞	
+NATION	109	dem	Libyan	利比亞人	
+NATION	114	name	Madagascar	馬達加斯加	
+NATION	114	dem	Malagasy	馬達加斯加人	
+NATION	115	name	Malawi	馬拉威	
+NATION	115	dem	Malawian	馬拉威人	
+NATION	118	name	Mali	馬利	
+NATION	118	dem	Malian	馬利人	
+NATION	121	name	Mauritania	茅利塔尼亞	
+NATION	121	dem	Mauritanian	茅利塔尼亞人	
+NATION	122	name	Mauritius	模里西斯	
+NATION	122	dem	Mauritian	模里西斯人	
+NATION	123	name	Mayotte	馬約特島	
+NATION	123	dem	Mahorais	馬約特島人	
+NATION	128	name	Morocco	摩洛哥	
+NATION	128	dem	Moroccan	摩洛哥人	
+NATION	129	name	Mozambique	莫三比克	
+NATION	129	dem	Mozambican	莫三比克人	
+NATION	131	name	Namibia	納米比亞	
+NATION	131	dem	Namibian	納米比亞人	
+NATION	137	name	Niger	尼日	
+NATION	137	dem	Nigerien	尼日人	
+NATION	138	name	Nigeria	奈及利亞	
+NATION	138	dem	Nigerian	奈及利亞人	
+NATION	154	name	Réunion	留尼旺	
+NATION	154	dem	Réunionnais	留尼旺人	
+NATION	157	name	Rwanda	盧安達	
+NATION	157	dem	Rwandan	盧安達人	
+NATION	165	name	Senegal	塞內加爾	
+NATION	165	dem	Senegalais	塞內加爾人	
+NATION	167	name	Seychelles	塞席爾	
+NATION	167	dem	Seychellois	塞席爾人	
+NATION	168	name	Sierra Leone	獅子山	
+NATION	168	dem	Sierra Leonean	獅子山人	
+NATION	173	name	São Tomé & Principe	聖多美普林西比	
+NATION	173	dem	Santomean	聖多美普林西比人	
+NATION	175	name	Somalia	索馬利亞	
+NATION	175	dem	Somalian	索馬利亞人	
+NATION	176	short		南非	遊戲用英文國名查找，name 保留英文
+NATION	176	dem	South African	南非人	
+NATION	182	name	Sudan	蘇丹	
+NATION	182	dem	Sudanese	蘇丹人	
+NATION	184	name	Eswatini	史瓦帝尼	
+NATION	184	dem	Swazi	史瓦帝尼人	
+NATION	190	name	Tanzania	坦尚尼亞	
+NATION	190	dem	Tanzanian	坦尚尼亞人	
+NATION	192	name	Congo	剛果共和國	
+NATION	192	dem	Congolese	剛果人	
+NATION	193	name	Gambia	甘比亞	
+NATION	193	dem	Gambian	甘比亞人	
+NATION	195	name	Togo	多哥	
+NATION	195	dem	Togolese	多哥人	
+NATION	198	name	Tunisia	突尼西亞	
+NATION	198	dem	Tunisian	突尼西亞人	
+NATION	203	name	Uganda	烏干達	
+NATION	203	dem	Ugandan	烏干達人	
+NATION	215	name	Zambia	尚比亞	
+NATION	215	dem	Zambian	尚比亞人	
+NATION	216	name	Zimbabwe	辛巴威	
+NATION	216	dem	Zimbabwean	辛巴威人	
+NATION	218	name	Western Sahara	西撒哈拉	
+NATION	218	dem	Sahrawi	西撒哈拉人	
+NATION	228	name	DR Congo	剛果民主共和國	
+NATION	228	dem	Zairean	剛果民主共和國人	
+NATION	233	name	South Sudan	南蘇丹	
+NATION	233	dem	South Sudanese	南蘇丹人	
+NATION	249	name	St. Helena	聖赫勒拿	
+NATION	249	dem	St. Helenian	聖赫勒拿人	
+NATION	1	name	Afghanistan	阿富汗	
+NATION	1	dem	Afghan	阿富汗人	
+NATION	16	name	Bahrain	巴林	
+NATION	16	dem	Bahraini	巴林人	
+NATION	17	name	Bangladesh	孟加拉	
+NATION	17	dem	Bangladeshi	孟加拉人	
+NATION	24	name	Bhutan	不丹	
+NATION	24	dem	Bhutanese	不丹人	
+NATION	30	name	Brunei	汶萊	
+NATION	30	dem	Bruneian	汶萊人	
+NATION	34	name	Cambodia	柬埔寨	
+NATION	34	dem	Cambodian	柬埔寨人	
+NATION	42	short		中國	遊戲用英文國名查找，name 保留英文
+NATION	42	dem	Chinese	中國人	
+STATE	746	name	Shanghai	上海市	
+STATE	747	name	Beijing	北京市	
+STATE	748	name	Hubei	湖北省	
+STATE	749	name	Chongqing	重慶市	
+STATE	750	name	Shaanxi	陝西省	
+STATE	751	name	Sichuan	四川省	
+STATE	752	name	Tianjin	天津市	
+STATE	753	name	Liaoning	遼寧省	
+STATE	754	name	Heilongjiang	黑龍江省	
+STATE	755	name	Guangdong	廣東省	
+STATE	756	name	Jiangsu	江蘇省	
+STATE	757	name	Shanxi	山西省	
+STATE	758	name	Jilin	吉林省	
+STATE	759	name	Hunan	湖南省	
+STATE	760	name	Shandong	山東省	
+STATE	761	name	Henan	河南省	
+STATE	762	name	Hebei	河北省	
+STATE	764	name	Zhejiang	浙江省	
+STATE	765	name	Jiangxi	江西省	
+STATE	766	name	Xinjiang Uygur	新疆維吾爾自治區	
+STATE	767	name	Gansu	甘肅省	
+STATE	768	name	Anhui	安徽省	
+STATE	769	name	Inner Mongolia	內蒙古自治區	
+STATE	770	name	Fujian	福建省	
+STATE	771	name	Guizhou	貴州省	
+STATE	772	name	Yunnan	雲南省	
+STATE	773	name	Guangxi Zhuang	廣西壯族自治區	
+STATE	774	name	Qinghai	青海省	
+STATE	775	name	Hainan	海南省	
+STATE	777	name	Ningxia Hui	寧夏回族自治區	
+STATE	778	name	Tibet	西藏自治區	
+CITY	73254	name	Shanghai	上海市	
+CITY	21761	name	Dali	大理市	
+CITY	28057	name	Gejiu	箇舊市	
+CITY	30288	name	Haikou	海口鎮	
+CITY	35459	name	Jinma	金馬	
+CITY	36381	name	Kaihua	開化	
+CITY	36411	name	Kaiyuan	開遠市	
+CITY	40473	name	Kunming	昆明市	
+CITY	41510	name	Lucheng	鹿城鎮	
+CITY	41814	name	Longquan	龍泉市	
+CITY	5682	name	Babu	八步區	
+CITY	6232	name	Baihe	百合鎮	
+CITY	8148	name	Beihai	北海市	
+CITY	9633	name	Binzhou	賓州鎮	
+CITY	10928	name	Bose	百色市	
+CITY	26785	name	Guilin	桂林市	
+CITY	26814	name	Guicheng	貴城	
+CITY	31596	name	Heshan	合山市	
+CITY	35445	name	Jinchengjiang	金城江區	
+CITY	35457	name	Jinji	金雞鎮	
+CITY	41278	name	Luorong	雒容鎮	
+CITY	43136	name	Laibin	來賓市	
+CITY	45226	name	Lianzhou	廉州鎮	
+CITY	45856	name	Liuzhou	柳州市	
+CITY	48895	name	Matong	桂平市	
+CITY	54092	name	Nandu	岑溪市	
+CITY	54126	name	Nanning	南寧市	
+CITY	59135	name	Pingnan	平南縣	
+CITY	61460	name	Pumiao	蒲廟鎮	
+CITY	63945	name	Qinzhou	欽州市	
+CITY	75080	name	Songhua	佳木斯市	
+CITY	85780	name	Wuzhou	梧州市	
+CITY	88393	name	Yashan	亞山鎮	
+CITY	88537	name	Yulin	玉林市	
+CITY	63905	name	Qiatou	橋頭鎮	
+CITY	87992	name	Xining	西寧市	
+CITY	19177	name	Chengmai	澄邁縣	
+CITY	30289	name	Haikou	海口市	
+CITY	45623	name	Lingao	臨高縣	
+CITY	63946	name	Qiongshan	瓊山區	
+CITY	71494	name	Sanya	三亞市	
+CITY	87683	name	Wanning	萬寧市	
+CITY	22198	name	Dawukou	大武口區	
+CITY	73642	name	Shitanjing	石灘井	
+CITY	73658	name	Shizuishan	石嘴山市	
+CITY	88732	name	Yinchuan	銀川市	
+CITY	43948	name	Lasa	拉薩市	
+NATION	43	short		台灣	遊戲用英文國名查找，name 保留英文
+NATION	43	dem	Taiwanese	台灣人	
+STATE	2915	name	New Taipei	新北市	
+STATE	2916	name	Kaohsiung	高雄市	
+STATE	2917	name	Taichung	台中市	
+STATE	2918	name	Tainan	台南市	
+STATE	2919	name	Hsinchu Shih	新竹市	
+STATE	2920	name	Keelung Shih	基隆市	
+STATE	2921	name	Taoyuan	桃園市	
+STATE	2922	name	Taipei	台北市	
+STATE	2923	name	Chiayi Shih	嘉義市	
+STATE	2924	name	Lienchiang	連江縣	
+STATE	2925	name	Changhua	彰化縣	
+STATE	2926	name	Pingtung	屏東縣	
+STATE	2927	name	Taichung Hsien	台中縣	
+STATE	2928	name	Taitung	台東縣	
+STATE	2929	name	Hualien	花蓮縣	
+STATE	2930	name	Nantou	南投縣	
+STATE	2931	name	Hsinchu Hsien	新竹縣	
+STATE	2932	name	Yunlin	雲林縣	
+STATE	2933	name	Yilan	宜蘭縣	
+STATE	2934	name	Miaoli	苗栗縣	
+STATE	2935	name	Penghu	澎湖縣	
+STATE	2936	name	Chiayi Hsien	嘉義縣	
+STATE	2937	name	Kinmen	金門縣	
+CITY	13661	name	Chungho	中和區	
+CITY	32772	name	Hsichih	汐止區	
+CITY	32775	name	Hsinchuang	新莊區	
+CITY	32778	name	Hsintien	新店區	
+CITY	35770	name	Juifang	瑞芳區	
+CITY	41507	name	Luchou	蘆洲區	
+CITY	62498	name	Panchiao	板橋區	
+CITY	70724	name	Sanchung	三重區	
+CITY	70841	name	Sanhsia	三峽區	
+CITY	73747	name	Shulin	樹林區	
+CITY	78512	name	Tanshui	淡水區	
+CITY	81469	name	Tucheng	土城區	
+CITY	88517	name	Yungho	永和區	
+CITY	88735	name	Yingko	鶯歌區	
+CITY	13430	name	Chishan	旗山區	
+CITY	25424	name	Fengshan	鳳山區	
+CITY	36868	name	Kangshan	岡山區	
+CITY	36950	name	Kaohsiung	高雄市	
+CITY	49444	name	Meinung	美濃區	
+CITY	13345	name	Chingshui	清水區	
+CITY	25426	name	Fengyuan	豐原區	
+CITY	73233	name	Shalu	沙鹿區	
+CITY	77871	name	Tachia	大甲區	
+CITY	78025	name	Taichung	台中市	
+CITY	78184	name	Tali	大里區	
+CITY	85902	name	Wuchi	梧棲區	
+CITY	13148	name	Chiali	佳里區	
+CITY	32776	name	Hsinhua	新化區	
+CITY	32779	name	Hsinying	新營區	
+CITY	32780	name	Hsuechia	學甲區	
+CITY	48898	name	Matou	麻豆區	
+CITY	62095	name	Paiho	白河區	
+CITY	73260	name	Shanhwa	善化區	
+CITY	78035	name	Tainan	台南市	
+CITY	88516	name	Yungkang	永康區	
+CITY	88668	name	Yenshui	鹽水區	
+CITY	32774	name	Hsinchu	新竹市	
+CITY	37642	name	Keelung	基隆市	
+CITY	13664	name	Chungli	中壢區	
+CITY	19176	name	Chengkung	成功鎮	待確認
+CITY	59129	name	Pingchen	平鎮區	
+CITY	63110	name	Pate	八德區	
+CITY	77870	name	Tachi	大溪區	
+CITY	78536	name	Taoyuan	桃園市	
+CITY	81625	name	Tungshih	東勢區	
+CITY	88110	name	Yangmei	楊梅區	
+CITY	78044	name	Taipei	台北市	
+CITY	13169	name	Chiayi	嘉義市	
+CITY	13241	name	Chihu	溪湖鎮	
+CITY	18783	name	Changhwa	彰化市	
+CITY	23882	name	Erhlin	二林鎮	
+CITY	32388	name	Homei	和美鎮	
+CITY	41417	name	Lukang	鹿港鎮	
+CITY	63469	name	Peitou	北斗鎮	
+CITY	79887	name	Tienchung	田中鎮	
+CITY	88566	name	Yuanlin	員林市	
+CITY	18835	name	Chaochou	潮州鎮	
+CITY	31409	name	Hengchun	恆春鎮	
+CITY	59137	name	Pingtung	屏東市	
+CITY	81623	name	Tungkang	東港鎮	
+CITY	40259	name	Kuanshan	關山鎮	
+CITY	78051	name	Taitung	台東市	
+CITY	25422	name	Fenglin	鳳林鎮	
+CITY	32807	name	Hualian	花蓮市	
+CITY	88539	name	Yuli	玉里鎮	
+CITY	13190	name	Chichi	集集鎮	
+CITY	13694	name	Chushan	竹山鎮	
+CITY	54148	name	Nantou	南投市	
+CITY	61432	name	Puli	埔里鎮	
+CITY	81334	name	Tsaotun	草屯鎮	
+CITY	13672	name	Chupei	竹北市	
+CITY	13698	name	Chutung	竹東鎮	
+CITY	32777	name	Hsinpu	新埔鎮	
+CITY	40258	name	Kuanhsi	關西鎮	
+CITY	32773	name	Hsilo	西螺鎮	
+CITY	33132	name	Huwei	虎尾鎮	
+CITY	63461	name	Peikang	北港鎮	
+CITY	80787	name	Touliu	斗六市	
+CITY	80795	name	Tounan	斗南鎮	
+CITY	81524	name	Tuku	土庫鎮	
+CITY	34198	name	Yilan	宜蘭市	
+CITY	42043	name	Lotung	羅東鎮	
+CITY	76593	name	Suao	蘇澳鎮	
+CITY	80773	name	Toucheng	頭城鎮	
+CITY	13530	name	Cholan	卓蘭鎮	
+CITY	13657	name	Chunan	竹南鎮	
+CITY	32672	name	Houlung	後龍鎮	
+CITY	50038	name	Miaoli	苗栗市	
+CITY	80775	name	Toufen	頭份市	
+CITY	81622	name	Tunghsiao	通霄鎮	
+CITY	88567	name	Yuanli	苑裡鎮	
+CITY	47088	name	Makung	馬公市	
+CITY	60667	name	Potzu	朴子市	
+CITY	61592	name	Putai	布袋鎮	
+CITY	78043	name	Taipao	太保市	
+CITY	78193	name	Talin	大林鎮	
+CITY	38535	name	Kincheng	金門縣	
+CITY	38624	name	Kinhsia	金沙鎮	
+CITY	38625	name	Kinhu	金湖鎮	
+NATION	57	name	East Timor	東帝汶	
+NATION	57	dem	East Timorese	東帝汶人	
+NATION	79	name	Guam	關島	
+NATION	79	dem	Guamanian	關島人	
+NATION	90	name	India	印度	
+NATION	90	dem	Indian	印度人	
+NATION	91	name	Indonesia	印尼	
+NATION	91	dem	Indonesian	印尼人	
+NATION	92	name	Iran	伊朗	
+NATION	92	dem	Iranian	伊朗人	
+NATION	93	name	Iraq	伊拉克	
+NATION	93	dem	Iraqi	伊拉克人	
+NATION	94	short		以色列	遊戲用英文國名查找，name 保留英文
+NATION	94	dem	Israeli	以色列人	
+NATION	98	short		日本	遊戲用英文國名查找，name 保留英文
+NATION	98	dem	Japanese	日本人	
+STATE	1633	name	Tokyo	東京都	
+STATE	1634	name	Kanagawa	神奈川縣	
+STATE	1635	name	Osaka	大阪府	
+STATE	1636	name	Aichi	愛知縣	
+STATE	1637	name	Hokkaido	北海道	
+STATE	1638	name	Hyogo	兵庫縣	
+STATE	1639	name	Kyoto	京都府	
+STATE	1640	name	Fukuoka	福岡縣	
+STATE	1641	name	Hiroshima	廣島縣	
+STATE	1642	name	Saitama	埼玉縣	
+STATE	1643	name	Miyagi	宮城縣	
+STATE	1644	name	Chiba	千葉縣	
+STATE	1645	name	Kumamoto	熊本縣	
+STATE	1646	name	Okayama	岡山縣	
+STATE	1647	name	Shizuoka	靜岡縣	
+STATE	1648	name	Kagoshima	鹿兒島縣	
+STATE	1649	name	Niigata	新潟縣	
+STATE	1650	name	Ehime	愛媛縣	
+STATE	1651	name	Ishikawa	石川縣	
+STATE	1652	name	Tochigi	栃木縣	
+STATE	1653	name	Oita	大分縣	
+STATE	1654	name	Nagasaki	長崎縣	
+STATE	1655	name	Gifu	岐阜縣	
+STATE	1656	name	Wakayama	和歌山縣	
+STATE	1657	name	Nara	奈良縣	
+STATE	1658	name	Nagano	長野縣	
+STATE	1659	name	Fukushima	福島縣	
+STATE	1660	name	Kochi	高知縣	
+STATE	1661	name	Kagawa	香川縣	
+STATE	1662	name	Toyama	富山縣	
+STATE	1663	name	Akita	秋田縣	
+STATE	1664	name	Miyazaki	宮崎縣	
+STATE	1665	name	Okinawa	沖繩縣	
+STATE	1666	name	Aomori	青森縣	
+STATE	1667	name	Shiga	滋賀縣	
+STATE	1668	name	Mie	三重縣	
+STATE	1669	name	Iwate	岩手縣	
+STATE	1670	name	Gunma	群馬縣	
+STATE	1671	name	Tokushima	德島縣	
+STATE	1672	name	Yamagata	山形縣	
+STATE	1673	name	Fukui	福井縣	
+STATE	1674	name	Ibaraki	茨城縣	
+STATE	1675	name	Yamaguchi	山口縣	
+STATE	1676	name	Yamanashi	山梨縣	
+STATE	1677	name	Saga	佐賀縣	
+STATE	1678	name	Shimane	島根縣	
+STATE	1679	name	Tottori	鳥取縣	
+CITY	803	name	Akiruno	秋留野市	
+CITY	804	name	Akishima	昭島市	
+CITY	18394	name	Chofu	調布市	
+CITY	24630	name	Fuchu	府中市	
+CITY	29998	name	Hoya	保谷市	
+CITY	30171	name	Hachioji	八王子市	
+CITY	30546	name	Hamura	羽村市	
+CITY	31765	name	Higashikurume	東久留米市	
+CITY	31767	name	Higashimurayama	東村山市	
+CITY	31770	name	Higashiyamato	東大和市	
+CITY	31979	name	Hino	日野市	
+CITY	33428	name	Itsukaichi	武藏五日市	
+CITY	34414	name	Inagi	稻城市	
+CITY	38942	name	Kiyose	清瀨市	
+CITY	39166	name	Kodaira	小平市	
+CITY	39202	name	Koganei	小金井市	
+CITY	39262	name	Kokubunji	國分寺市	
+CITY	39343	name	Komae	狛江市	
+CITY	40465	name	Kunitachi	國立市	
+CITY	46421	name	Machida	町田市	
+CITY	50742	name	Mitaka	三鷹市	
+CITY	50820	name	Mizuho	瑞穗町	
+CITY	52705	name	Musashimurayama	武藏村山市	
+CITY	52706	name	Musashino	武藏野市	
+CITY	58288	name	Ome	青梅市	
+CITY	77872	name	Tachikawa	立川市	
+CITY	78284	name	Tama	多摩市	
+CITY	78405	name	Tanashi	田無市	
+CITY	91008	name	Nishitokyo	西東京市	
+CITY	641	name	Aikawa	愛川町	
+CITY	3376	name	Ayase	綾瀨市	
+CITY	4742	name	Atsugi	厚木市	
+CITY	13232	name	Chigasaki	茅崎市	
+CITY	22648	name	Ebina	海老名市	
+CITY	24603	name	Fujisawa	藤澤市	
+CITY	30191	name	Hadano	秦野市	
+CITY	30338	name	Hakone	箱根町	
+CITY	31095	name	Hayama	葉山町	
+CITY	32007	name	Hiratsuka	平塚市	
+CITY	33682	name	Isehara	伊勢原市	
+CITY	36662	name	Kamakura	鐮倉市	
+CITY	37534	name	Kawasaki	川崎市	
+CITY	50457	name	Minamiashigara	南足柄市	
+CITY	50794	name	Miura	三浦市	
+CITY	55671	name	Ninomiya	二宮町	
+CITY	56788	name	Odawara	小田原市	
+CITY	58294	name	Oiso	大磯町	
+CITY	67822	name	Sagamihara	相模原市	
+CITY	69698	name	Samukawa	寒川町	
+CITY	73633	name	Shiroyama	城山	
+CITY	81389	name	Tsukui	相模原市	
+CITY	88034	name	Yokohama	橫濱市	
+CITY	88035	name	Yokosuka	橫須賀市	
+CITY	88234	name	Yamato	大和市	
+CITY	88551	name	Yugawara	湯河原町	
+CITY	88835	name	Zama	座間市	
+CITY	88897	name	Zushi	逗子市	
+CITY	21706	name	Daito	大東市	
+CITY	24611	name	Fujiidera	藤井寺市	
+CITY	30162	name	Habikino	羽曳野市	
+CITY	30596	name	Hannan	阪南市	
+CITY	31763	name	Higashiosaka	東大阪市	
+CITY	32001	name	Hirakata	枚方市	
+CITY	33245	name	Izumisano	泉佐野市	
+CITY	33246	name	Izumiotsu	泉大津市	
+CITY	33248	name	Izumi	和泉市	
+CITY	33941	name	Ibaraki	茨木市	
+CITY	34166	name	Ikeda	池田市	
+CITY	36288	name	Kadoma	門真市	
+CITY	36412	name	Kaizuka	貝塚市	
+CITY	37307	name	Kashiwara	柏原市	
+CITY	37371	name	Katano	交野市	
+CITY	37519	name	Kawachinagano	河內長野市	
+CITY	38843	name	Kishiwada	岸和田市	
+CITY	40404	name	Kumatori	熊取町	
+CITY	48910	name	Matsubara	松原市	
+CITY	50226	name	Mihara	美原區	
+CITY	50442	name	Mino	箕面市	
+CITY	50686	name	Misaki	岬町	
+CITY	51852	name	Moriguchi	守口市	
+CITY	55346	name	Neyagawa	寢屋川市	
+CITY	58280	name	Osakasayama	大阪狹山市	
+CITY	58281	name	Osaka	大阪市	
+CITY	69284	name	Sakai	堺市	
+CITY	72800	name	Sennan	泉南市	
+CITY	72997	name	Settsu	攝津市	
+CITY	73530	name	Shijonawate	四條畷市	
+CITY	73559	name	Shimamoto	島本町	
+CITY	76707	name	Suita	吹田市	
+CITY	78072	name	Takaishi	高石市	
+CITY	78084	name	Takatsuki	高槻市	
+CITY	80542	name	Tondabayashi	富田林市	
+CITY	80864	name	Toyonaka	豐中市	
+CITY	80865	name	Toyono	豐能町	
+CITY	88613	name	Yao	八尾市	
+CITY	93162	name	Kanan	河南町	
+CITY	523	name	Agui	阿久比町	
+CITY	3092	name	Anjo	安城市	
+CITY	4743	name	Atsumi	渥美	
+CITY	9718	name	Bisai	尾西市	
+CITY	13422	name	Chiryu	知立市	
+CITY	13447	name	Chita	知多市	
+CITY	24525	name	Fuso	扶桑町	
+CITY	24605	name	Fujioka	豐田市	
+CITY	27602	name	Gamagori	蒲郡市	
+CITY	30568	name	Handa	半田市	
+CITY	31303	name	Hekinan	碧南市	
+CITY	31769	name	Higashiura	東浦町	
+CITY	33327	name	Iwakura	岩倉市	
+CITY	33572	name	Isshiki	一色町	
+CITY	33997	name	Ichinomiya	一宮市	
+CITY	34433	name	Inazawa	稻澤市	
+CITY	34605	name	Inuyama	犬山市	
+CITY	35439	name	Jimokuji	甚目寺町	
+CITY	35970	name	Konan	江南市	
+CITY	36875	name	Kanie	蟹江町	
+CITY	37169	name	Kariya	刈谷市	
+CITY	37354	name	Kasugai	春日井市	
+CITY	38667	name	Kira	吉良町	
+CITY	38863	name	Kisogawa	木曾川町	
+CITY	39345	name	Komaki	小牧市	
+CITY	39710	name	Kota	幸田町	
+CITY	39828	name	Kozakai	小坂井町	
+CITY	50225	name	Mihama	美濱町	
+CITY	50458	name	Minamichita	南知多町	
+CITY	50796	name	Miwa	美和町	
+CITY	50813	name	Miyoshi	三好市	
+CITY	53810	name	Nagakute	長久手市	
+CITY	53844	name	Nagoya	名古屋市	
+CITY	55701	name	Nishiharu	西春町	
+CITY	55705	name	Nishio	西尾市	
+CITY	55713	name	Nisshin	日進市	
+CITY	57013	name	Okazaki	岡崎市	
+CITY	58157	name	Owariashi	尾張旭市	
+CITY	58297	name	Oharu	大治町	
+CITY	58302	name	Obu	大府市	
+CITY	71503	name	Saori	瀨戶市	
+CITY	71962	name	Saya	佐屋町	
+CITY	72992	name	Seto	瀨戶市	
+CITY	73536	name	Shikatsu	師勝町	
+CITY	73589	name	Shinshiro	新城市	
+CITY	73603	name	Shippo	七寶町	
+CITY	74772	name	Sobue	祖父江町	
+CITY	78007	name	Tahara	田原市	
+CITY	78068	name	Takahama	高濱市	
+CITY	78094	name	Taketoyo	武豐町	
+CITY	80391	name	Togo	東鄉町	
+CITY	80404	name	Tokai	東海市	
+CITY	80419	name	Tokoname	常滑市	
+CITY	80859	name	Toyoake	豐明市	
+CITY	80862	name	Toyohashi	豐橋市	
+CITY	80863	name	Toyokawa	豐川市	
+CITY	80870	name	Toyota	豐田市	
+CITY	81400	name	Tsushima	津島市	
+CITY	88349	name	Yatomi	彌富市	
+CITY	92871	name	Aisai	愛西市	
+CITY	92908	name	Toyoyama	豐山町	
+CITY	93163	name	Ama	海部市	
+CITY	340	name	Abashiri	網走市	
+CITY	760	name	Akabira	赤平市	
+CITY	4344	name	Asahikawa	旭川市	
+CITY	4417	name	Ashibetsu	蘆別市	
+CITY	9283	name	Bibai	美唄市	
+CITY	9421	name	Bihoro	美幌町	
+CITY	13456	name	Chitose	千歲市	
+CITY	22113	name	Date	伊達市	
+CITY	22644	name	Ebetsu	江別市	
+CITY	23713	name	Eniwa	惠庭市	
+CITY	24537	name	Furano	富良野市	
+CITY	24600	name	Fukagawa	深川市	
+CITY	30337	name	Hakodate	函館市	
+CITY	33325	name	Iwanai	岩內町	
+CITY	33326	name	Iwamizawa	岩見澤市	
+CITY	33659	name	Ishikari	石狩市	
+CITY	36736	name	Kamiiso	上磯町	
+CITY	38885	name	Kitahiroshima	北廣島市	
+CITY	38893	name	Kitami	北見市	
+CITY	40612	name	Kushiro City	釧路市	
+CITY	40613	name	Kushiro	釧路市	
+CITY	47083	name	Makubetsu	幕別町	
+CITY	50238	name	Mikasa	三笠市	
+CITY	51150	name	Mombetsu	紋別市	
+CITY	52658	name	Muroran	室蘭市	
+CITY	53947	name	Nakashibetsu	中標津町	
+CITY	54054	name	Nanae	七飯町	
+CITY	54472	name	Nayoro	名寄市	
+CITY	54698	name	Nemuro	根室市	
+CITY	55841	name	Noboribetsu	登別市	
+CITY	56655	name	Obihiro	帶廣市	
+CITY	57926	name	Otaru	小樽市	
+CITY	57950	name	Otofuke	音更町	
+CITY	65901	name	Rumoi	留萌市	
+CITY	71531	name	Sapporo	札幌市	
+CITY	73511	name	Shibetsu	士別市	
+CITY	73614	name	Shiraoi	白老町	
+CITY	73660	name	Shizunai	靜內町	
+CITY	76891	name	Sunagawa	砂川市	
+CITY	77657	name	Tobetsu	當別町	
+CITY	78101	name	Takikawa	瀧川市	
+CITY	80481	name	Tomakomai	苫小牧市	
+CITY	82719	name	Utashinai	歌志內市	
+CITY	87458	name	Wakkanai	稚內市	
+CITY	88028	name	Yoichi	余市町	
+CITY	88562	name	Yubari	夕張市	
+CITY	92875	name	Hokuto	北斗市	
+CITY	92883	name	Mukawa	鵡川町	
+CITY	92890	name	Shikabe	鹿部町	
+CITY	92905	name	Saroma	佐呂間町	
+CITY	92910	name	Yakumo	八雲町	
+CITY	95469	name	Setana	瀨棚町	
+CITY	95470	name	Matsumae	松前町	
+CITY	669	name	Aioi	相生市	
+CITY	750	name	Ako	赤穗市	
+CITY	765	name	Akashi	明石市	
+CITY	2506	name	Amagasaki	尼崎市	
+CITY	4423	name	Ashiya	蘆屋市	
+CITY	24590	name	Fukusaki	福崎町	
+CITY	30699	name	Harima	播磨町	
+CITY	31933	name	Himeji	姬路市	
+CITY	33504	name	Itami	伊丹市	
+CITY	34413	name	Inagawa	豬名川町	
+CITY	34418	name	Inami	稻美町	
+CITY	35966	name	Kobe	神戶市	
+CITY	35968	name	Kodera	香寺町	
+CITY	36440	name	Kakogawa	加古川市	
+CITY	37268	name	Kasai	加西市	
+CITY	37530	name	Kawanishi	川西市	
+CITY	50253	name	Miki	三木市	
+CITY	54076	name	Nandan	南淡路市	
+CITY	55703	name	Nishinomiya	西宮市	
+CITY	55706	name	Nishiwaki	西脇市	
+CITY	57372	name	Ono	小野市	
+CITY	70736	name	Sanda	三田市	
+CITY	71725	name	Sasayama	丹波篠山市	
+CITY	76871	name	Sumoto	洲本市	
+CITY	78049	name	Taishi	太子町	
+CITY	78079	name	Takarazuka	寶塚市	
+CITY	78081	name	Takasago	高砂市	
+CITY	78738	name	Tatsuno	龍野市	
+CITY	80866	name	Toyooka	豐岡市	
+CITY	88233	name	Yamasaki	宍粟市	
+CITY	88388	name	Yashiro	加東市	
+CITY	88527	name	Yumesaki	夢前町	
+CITY	91250	name	Yabu	養父市	
+CITY	92877	name	Minamiawaji	南淡路市	
+CITY	92895	name	Asago	朝來市	
+CITY	92903	name	Sayo	佐用町	
+CITY	95465	name	Taka	多可町	
+CITY	3361	name	Ayabe	綾部市	
+CITY	24597	name	Fukuchiyama	福知山市	
+CITY	34635	name	Joyo	城陽市	
+CITY	36728	name	Kameoka	龜岡市	
+CITY	38951	name	Kizu	木津町	
+CITY	40422	name	Kumiyama	久御山町	
+CITY	40713	name	Kyoto	京都市	
+CITY	40738	name	Kyotanabe	京田邊市	
+CITY	46985	name	Maizuru	舞鶴市	
+CITY	50810	name	Miyazu	宮津市	
+CITY	52453	name	Muko	向日市	
+CITY	53813	name	Nagaokakyo	長岡京市	
+CITY	72605	name	Seika	精華町	
+CITY	82116	name	Uji	宇治市	
+CITY	88291	name	Yawata	八幡市	
+CITY	92872	name	Kyotango	京丹後市	
+CITY	2508	name	Amagi	甘木市	
+CITY	12920	name	Buzen	豐前市	
+CITY	13257	name	Chikugo	筑後市	
+CITY	13258	name	Chikushino	筑紫野市	
+CITY	22246	name	Dazaifu	太宰府市	
+CITY	24592	name	Fukuoka	福岡市	
+CITY	24594	name	Fukuma	福津市	
+CITY	32015	name	Hirokawa	廣川町	
+CITY	32421	name	Honami	穗波町	
+CITY	34146	name	Iizuka	飯塚市	
+CITY	34428	name	Inatsuki	嘉麻市	
+CITY	36814	name	Kanda	苅田町	
+CITY	37353	name	Kasuga	春日市	
+CITY	37360	name	Kasuya	粕屋町	
+CITY	37535	name	Kawasaki	川崎町	
+CITY	38890	name	Kitakyushu	北九州市	
+CITY	39200	name	Koga	古賀市	
+CITY	40519	name	Kurate	鞍手町	
+CITY	40585	name	Kurume	久留米市	
+CITY	46609	name	Maebaru	前原市	
+CITY	50808	name	Miyata	宮田町	
+CITY	50821	name	Mizumaki	水卷町	
+CITY	52526	name	Munakata	宗像市	
+CITY	53574	name	Nogata	直方市	
+CITY	53939	name	Nakagawa	那珂川町	
+CITY	53941	name	Nakama	中間市	
+CITY	56924	name	Ogori	小郡市	
+CITY	57001	name	Okagaki	岡垣町	
+CITY	58282	name	Onojo	大野城市	
+CITY	58285	name	Omuta	大牟田市	
+CITY	58291	name	Okawa	大川市	
+CITY	71721	name	Sasaguri	篠栗町	
+CITY	72981	name	Setaka	瀨高町	
+CITY	73561	name	Shime	志免町	
+CITY	73577	name	Shingu	新宮町	
+CITY	76663	name	Sue	須惠町	
+CITY	77967	name	Tagawa	田川市	
+CITY	78519	name	Tanushimaru	田主丸町	
+CITY	82238	name	Umi	宇美町	
+CITY	88224	name	Yamada	山田市	
+CITY	88240	name	Yame	八女市	
+CITY	88258	name	Yanagawa	柳川市	
+CITY	88542	name	Yukuhashi	行橋市	
+CITY	91252	name	Itoshima	絲島市	
+CITY	92898	name	Asakura	朝倉市	
+CITY	95587	name	Kama	嘉麻市	
+CITY	24588	name	Fukuyama	福山市	
+CITY	24627	name	Fuchu	府中市	
+CITY	24628	name	Fuchu	府中町	
+CITY	30959	name	Hatsukaichi	廿日市市	
+CITY	31764	name	Higashihiroshima	東廣島市	
+CITY	32017	name	Hiroshima	廣島市	
+CITY	34578	name	Innoshima	因島市	
+CITY	36405	name	Kaita	海田町	
+CITY	36898	name	Kannabe	神邊町	
+CITY	40398	name	Kumano	熊野町	
+CITY	40535	name	Kure	吳市	
+CITY	40562	name	Kurose	黑瀨町	
+CITY	50227	name	Mihara	三原市	
+CITY	50812	name	Miyoshi	三次市	
+CITY	57377	name	Onomichi	尾道市	
+CITY	58278	name	Otake	大竹市	
+CITY	58284	name	Ono	大野町	
+CITY	73139	name	Shobara	庄原市	
+CITY	73582	name	Shinichi	福山市	
+CITY	78089	name	Takehara	竹原市	
+CITY	430	name	Ageo	上尾市	
+CITY	4345	name	Asaka	朝霞市	
+CITY	13192	name	Chichibu	秩父市	
+CITY	24598	name	Fukiage	吹上町	
+CITY	24599	name	Fukaya	深谷市	
+CITY	24610	name	Fujimi	富士見市	
+CITY	26517	name	Gyoda	行田市	
+CITY	30593	name	Hanno	飯能市	
+CITY	30626	name	Hanyu	羽生市	
+CITY	30928	name	Hasuda	蓮田市	
+CITY	30952	name	Hatogaya	鳩谷市	
+CITY	30954	name	Hatoyama	鳩山町	
+CITY	31737	name	Hidaka	日高市	
+CITY	31766	name	Higashimatsuyama	東松山市	
+CITY	32451	name	Honjo	本庄市	
+CITY	33320	name	Iwatsuki	岩槻區	
+CITY	33722	name	Iruma	入間市	
+CITY	34407	name	Ina	伊奈町	
+CITY	35972	name	Konosu	鴻巢市	
+CITY	36734	name	Kamifukuoka	上福岡市	
+CITY	36742	name	Kamisato	上里町	
+CITY	37355	name	Kasukabe	春日部市	
+CITY	37520	name	Kawagoe	川越市	
+CITY	37521	name	Kawaguchi	川口市	
+CITY	37524	name	Kawajima	川島町	
+CITY	37595	name	Kazo	加須市	
+CITY	38818	name	Kisai	騎西町	
+CITY	38894	name	Kitamoto	北本市	
+CITY	39169	name	Kodama	兒玉郡	
+CITY	39641	name	Koshigaya	越谷市	
+CITY	40327	name	Kuki	久喜市	
+CITY	40390	name	Kumagaya	熊谷市	
+CITY	40544	name	Kurihashi	栗橋町	
+CITY	48912	name	Matsubushi	松伏町	
+CITY	49669	name	Menuma	妻沼町	
+CITY	50690	name	Misato	三鄉市	
+CITY	50807	name	Miyashiro	宮代町	
+CITY	50811	name	Miyoshi	三芳町	
+CITY	51895	name	Moroyama	毛呂山町	
+CITY	55590	name	Niiza	新座市	
+CITY	56902	name	Ogawa	小川町	
+CITY	57019	name	Okegawa	桶川市	
+CITY	58296	name	Oi	富士見野市	
+CITY	67193	name	Soka	草加市	
+CITY	69261	name	Saitama	埼玉市	
+CITY	69280	name	Sakado	坂戶市	
+CITY	71786	name	Satte	幸手市	
+CITY	71967	name	Sayama	狹山市	
+CITY	73140	name	Shobu	菖蒲町	
+CITY	73142	name	Showa	庄和町	
+CITY	73539	name	Shiki	志木市	
+CITY	73615	name	Shiraoka	白岡市	
+CITY	76685	name	Sugito	杉戶町	
+CITY	80365	name	Toda	戶田市	
+CITY	80422	name	Tokorozawa	所澤市	
+CITY	81397	name	Tsurugashima	鶴島市	
+CITY	87438	name	Wako	和光市	
+CITY	87702	name	Warabi	蕨市	
+CITY	87826	name	Washimiya	鷲宮町	
+CITY	88072	name	Yorii	寄居町	
+CITY	88099	name	Yoshikawa	吉川市	
+CITY	88100	name	Yoshimi	吉見町	
+CITY	88389	name	Yashio	八潮市	
+CITY	92893	name	Namagawa	滑川町	
+CITY	92915	name	Ranzan	嵐山町	
+CITY	24526	name	Furukawa	古川市	
+CITY	30861	name	Hasama	柴田町	
+CITY	33324	name	Iwanuma	岩沼市	
+CITY	33654	name	Ishinomaki	石卷市	
+CITY	36445	name	Kakuda	角田市	
+CITY	37926	name	Kesennuma	氣仙沼市	
+CITY	39205	name	Kogota	美里町	
+CITY	48606	name	Marumori	丸森町	
+CITY	54352	name	Natori	名取市	
+CITY	56903	name	Ogawara	大河原町	
+CITY	64253	name	Rifu	利府町	
+CITY	72769	name	Sendai	仙台市	
+CITY	73509	name	Shibata	柴田町	
+CITY	73516	name	Shichigahama	七濱町	
+CITY	73593	name	Shiogama	鹽竈市	
+CITY	73628	name	Shiroishi	白石市	
+CITY	77958	name	Tagajo	多賀城市	
+CITY	78054	name	Taiwa	大和町	
+CITY	80519	name	Tomiya	富谷町	
+CITY	85402	name	Watari	亘理町	
+CITY	87460	name	Wakuya	涌谷町	
+CITY	88243	name	Yamoto	山元町	
+CITY	91181	name	Osaki	大崎市	
+CITY	92902	name	Zao	藏王町	
+CITY	1967	name	Abiko	我孫子市	
+CITY	4343	name	Asahi	旭市	
+CITY	13173	name	Chiba	千葉市	
+CITY	18395	name	Choshi	銚子市	
+CITY	24512	name	Futtsu	富津市	
+CITY	24518	name	Fussa	福生市	
+CITY	24558	name	Funabashi	船橋市	
+CITY	33879	name	Inzai	印西市	
+CITY	33994	name	Ichihara	市原市	
+CITY	33995	name	Ichikawa	市川市	
+CITY	36660	name	Kamagaya	鐮谷市	
+CITY	36755	name	Kamogawa	鴨川市	
+CITY	37306	name	Kashiwa	柏市	
+CITY	37437	name	Katsuura	勝浦市	
+CITY	38505	name	Kimitsu	君津市	
+CITY	38826	name	Kisarazu	木更津市	
+CITY	40316	name	Kujukuri	九十九里町	
+CITY	48913	name	Matsudo	松戶市	
+CITY	50905	name	Mobara	茂原市	
+CITY	53818	name	Nagareyama	流山市	
+CITY	54220	name	Narashino	習志野市	
+CITY	54246	name	Narita	成田市	
+CITY	54276	name	Naruto	山武市	
+CITY	55853	name	Noda	野田市	
+CITY	56941	name	Ohara	夷隅市	
+CITY	57309	name	Omigawa	小見川町	
+CITY	58304	name	Oamishirasato	大網白里市	
+CITY	69281	name	Sakae	榮町	
+CITY	69307	name	Sakura	佐倉市	
+CITY	69640	name	Sambu	山武郡	
+CITY	71940	name	Sawara	佐原市	
+CITY	72624	name	Sekiyado	関宿町	
+CITY	73141	name	Shonan	沼南町	
+CITY	73627	name	Shiroi	白井市	
+CITY	73641	name	Shisui	酒井町	
+CITY	74800	name	Sodegaura	袖浦市	
+CITY	77659	name	Togane	東金市	
+CITY	78729	name	Tateyama	館山市	
+CITY	80517	name	Tomisato	富里市	
+CITY	82513	name	Urayasu	浦安市	
+CITY	88031	name	Yokaichiba	八日市場市	
+CITY	88102	name	Yotsukaido	四街道市	
+CITY	88152	name	Yachimata	八街市	
+CITY	88153	name	Yachiyo	八千代市	
+CITY	92876	name	Yokoshibahikari	橫芝光町	
+CITY	92888	name	Sanmu	山武市	
+CITY	92897	name	Sosa	匝瑳市	
+CITY	92914	name	Otaki	大多喜町	
+CITY	95414	name	Katori	香取市	
+CITY	3763	name	Arao	荒尾市	
+CITY	4419	name	Ashikita	蘆北町	
+CITY	4498	name	Aso	阿蘇市	
+CITY	32054	name	Hitoyoshi	人吉市	
+CITY	32429	name	Hondo	本渡市	
+CITY	35601	name	Jonan	熊本市南區	
+CITY	38403	name	Kikuchi	菊池市	
+CITY	38405	name	Kikuyo	菊陽町	
+CITY	39640	name	Koshi	合志市	
+CITY	40396	name	Kumamoto	熊本市	
+CITY	48690	name	Mashiki	益城町	
+CITY	48911	name	Matsubase	松橋町	
+CITY	50455	name	Minamata	水俣市	
+CITY	55699	name	Nishigoshi	西合志町	
+CITY	58274	name	Ozu	大津町	
+CITY	78302	name	Tamana	玉名市	
+CITY	82044	name	Ueki	宇城市	
+CITY	82630	name	Ushibuka	牛深市	
+CITY	82744	name	Uto	宇土市	
+CITY	88226	name	Yamaga	山鹿市	
+CITY	88345	name	Yatsushiro	八代市	
+CITY	92894	name	Gyokuto	玉東町	
+CITY	9842	name	Bizen	備前市	
+CITY	33940	name	Ibara	井原市	
+CITY	36754	name	Kamogata	鴨方町	
+CITY	37277	name	Kasaoka	笠岡市	
+CITY	40517	name	Kurashiki	倉敷市	
+CITY	46270	name	Mabi	真備町	
+CITY	55588	name	Niimi	新見市	
+CITY	57012	name	Okayama	岡山市	
+CITY	71497	name	Sanyo	山陽町	
+CITY	74843	name	Soja	總社市	
+CITY	78069	name	Takahashi	高梁市	
+CITY	78305	name	Tamano	玉野市	
+CITY	81401	name	Tsuyama	津山市	
+CITY	4339	name	Asaba	淺羽町	
+CITY	4609	name	Atami	熱海市	
+CITY	21708	name	Daito	大東町	
+CITY	24591	name	Fukuroi	袋井市	
+CITY	24607	name	Fujinomiya	富士宮市	
+CITY	24612	name	Fujieda	藤枝市	
+CITY	24613	name	Fuji	富士市	
+CITY	29225	name	Gotemba	御殿場市	
+CITY	30278	name	Haibara	榛原郡	
+CITY	30447	name	Hamakita	濱北市	
+CITY	30449	name	Hamamatsu	濱松市	
+CITY	30450	name	Hamaoka	濱岡町	
+CITY	32638	name	Hosoe	細江町	
+CITY	33322	name	Iwata	磐田市	
+CITY	33550	name	Ito	伊東市	
+CITY	36432	name	Kakegawa	掛川市	
+CITY	36807	name	Kanaya	金谷町	
+CITY	36903	name	Kannami	函南町	
+CITY	38404	name	Kikugawa	菊川市	
+CITY	39621	name	Kosai	湖西市	
+CITY	50701	name	Mishima	三島市	
+CITY	51844	name	Mori	森町	
+CITY	53025	name	Numazu	沼津市	
+CITY	53809	name	Nagaizumi	長泉町	
+CITY	58212	name	Oyama	小山町	
+CITY	58295	name	Oigawa	大井川町	
+CITY	66033	name	Ryuyo	龍洋町	
+CITY	67828	name	Sagara	相良町	
+CITY	73558	name	Shimada	島田市	
+CITY	73562	name	Shimizu	清水市	
+CITY	73563	name	Shimizu	清水町	
+CITY	73566	name	Shimoda	下田市	
+CITY	73661	name	Shizuoka	靜岡市	
+CITY	77070	name	Susono	裾野市	
+CITY	79185	name	Tenryu	天龍市	
+CITY	80860	name	Toyoda	豐田町	
+CITY	88097	name	Yoshida	吉田町	
+CITY	88187	name	Yaizu	燒津市	
+CITY	92889	name	Omaezaki	御前崎市	
+CITY	674	name	Aira	姶良市	
+CITY	886	name	Akune	阿久根市	
+CITY	31099	name	Hayato	隼人町	
+CITY	33247	name	Izumi	出水市	
+CITY	33981	name	Ibusuki	指宿市	
+CITY	34147	name	Ijuin	日置市	
+CITY	36355	name	Kagoshima	鹿兒島市	
+CITY	36419	name	Kajiki	加治木町	
+CITY	36922	name	Kanoya	鹿屋市	
+CITY	37286	name	Kaseda	加世田市	
+CITY	39261	name	Kokubu	霧島市	
+CITY	40609	name	Kushikino	市來串木野市	
+CITY	47091	name	Makurazaki	枕崎市	
+CITY	54486	name	Naze	名瀨市	
+CITY	55704	name	Nishinoomote	西之表市	
+CITY	58290	name	Okuchi	大口市	
+CITY	72770	name	Sendai	薩摩川內市	
+CITY	73515	name	Shibushi	志布志市	
+CITY	76666	name	Sueyoshi	末吉町	
+CITY	78692	name	Tarumizu	垂水市	
+CITY	92881	name	Ichikikushikino	市來串木野市	
+CITY	92896	name	Osaki	大崎町	
+CITY	93194	name	Satsumasendai	薩摩川內市	
+CITY	93195	name	Hioki	日置市	
+CITY	95466	name	Setouchi	瀨戶內町	
+CITY	3726	name	Arai	妙高市	
+CITY	24629	name	Fuchu	婦中町	待確認
+CITY	29197	name	Gosen	五泉市	
+CITY	33435	name	Itoigawa	絲魚川市	
+CITY	34632	name	Joetsu	上越市	
+CITY	36699	name	Kameda	龜田町	
+CITY	36753	name	Kamo	加茂市	
+CITY	37308	name	Kashiwazaki	柏崎市	
+CITY	40561	name	Kurosaki	黑埼町	
+CITY	47049	name	Maki	卷町	
+CITY	50773	name	Mitsuke	見附市	
+CITY	52445	name	Muika	六日町	
+CITY	52603	name	Murakami	村上市	
+CITY	52605	name	Muramatsu	五泉市	
+CITY	53812	name	Nagaoka	長岡市	
+CITY	53940	name	Nakajo	胎內市	
+CITY	55586	name	Niigata	新潟市	
+CITY	55589	name	Niitsu	新津市	
+CITY	56985	name	Ojiya	小千谷市	
+CITY	66031	name	Ryotsu	佐渡市	
+CITY	70848	name	Sanjo	三條市	
+CITY	73510	name	Shibata	新發田市	
+CITY	73596	name	Shiozawa	南魚沼市	
+CITY	73632	name	Shirone	白根市	
+CITY	76698	name	Suibara	水原町	
+CITY	80354	name	Tochio	栃尾市	
+CITY	80407	name	Tokamachi	十日町市	
+CITY	80868	name	Toyosaka	豐榮市	
+CITY	81385	name	Tsubame	燕市	
+CITY	88096	name	Yoshida	上越市	
+CITY	92920	name	Seiro	聖籠町	
+CITY	92921	name	Agano	阿賀野市	
+CITY	95468	name	Sado	佐渡市	
+CITY	32234	name	Hojo	北條市	
+CITY	33279	name	Iyomishima	四國中央市	
+CITY	33280	name	Iyo	伊予市	
+CITY	34333	name	Imabari	今治市	
+CITY	37532	name	Kawanoe	川之江市	
+CITY	48650	name	Masaki	松前町	
+CITY	48918	name	Matsuyama	松山市	
+CITY	55587	name	Niihama	新居濱市	
+CITY	58273	name	Ozu	大洲市	
+CITY	67898	name	Saijo	西條市	
+CITY	73524	name	Shigenobu	東温市	
+CITY	80333	name	Tobe	砥部町	
+CITY	80858	name	Toyo	東予市	
+CITY	82789	name	Uwajima	宇和島市	
+CITY	88290	name	Yawatahama	八幡濱市	
+CITY	91254	name	Shikokuch&#363;&#333;	四國中央市	
+CITY	92899	name	Kumakogen	久萬高原町	
+CITY	92943	name	Ainan	愛南町	
+CITY	95602	name	Seiyo	西予市	
+CITY	30339	name	Hakui	羽咋市	
+CITY	36342	name	Kaga	加賀市	
+CITY	36808	name	Kanazawa	金澤市	
+CITY	39354	name	Komatsu	小松市	
+CITY	48934	name	Matto	松任市	
+CITY	54059	name	Nanao	七尾市	
+CITY	55951	name	Nonoichi	野野市市	
+CITY	77132	name	Suzu	珠洲市	
+CITY	81386	name	Tsubata	津幡町	
+CITY	81398	name	Tsurugi	鶴來本町	
+CITY	81986	name	Uchinada	內灘町	
+CITY	87436	name	Wajima	輪島市	
+CITY	92900	name	Anamizu	穴水町	
+CITY	92919	name	Hakusan	白山市	
+CITY	95461	name	Hōdatsushimizu	寶達志水町	
+CITY	4418	name	Ashikaga	足利市	
+CITY	24606	name	Fujioka	藤岡町	
+CITY	33331	name	Iwafune	岩舟町	
+CITY	34335	name	Imaichi	今市市	
+CITY	36739	name	Kaminokawa	上三川町	
+CITY	36944	name	Kanuma	鹿沼市	
+CITY	37096	name	Karasuyama	那須烏山市	
+CITY	37518	name	Kawachi	河內郡	
+CITY	40558	name	Kuroiso	黑磯市	
+CITY	45967	name	Moka	真岡市	
+CITY	48691	name	Mashiko	益子町	
+CITY	50050	name	Mibu	壬生町	
+CITY	50459	name	Minamikawachi	南河內町	
+CITY	52038	name	Motegi	茂木町	
+CITY	54314	name	Nasu	那須町	
+CITY	55605	name	Nikko	日光市	
+CITY	55702	name	Nishinasuno	那須鹽原市	
+CITY	55876	name	Nogi	野木町	
+CITY	56945	name	Ohira	大平町	
+CITY	58211	name	Oyama	小山市	
+CITY	58277	name	Otawara	大田原市	
+CITY	70916	name	Sano	佐野市	
+CITY	78076	name	Takanezawa	佐野市	
+CITY	78518	name	Tanuma	田沼町	
+CITY	80352	name	Tochigi	栃木市	
+CITY	82117	name	Ujiie	櫻市	
+CITY	82753	name	Utsunomiya	宇都宮市	
+CITY	88184	name	Yaita	矢板市	
+CITY	92907	name	Nasushiobara	那須鹽原市	
+CITY	8645	name	Beppu	別府市	
+CITY	12546	name	Bungotakada	豐後高田市	
+CITY	31839	name	Hiji	日出町	
+CITY	32046	name	Hita	日田市	
+CITY	38912	name	Kitsuki	杵築市	
+CITY	40624	name	Kusu	玖珠町	
+CITY	53949	name	Nakatsu	中津市	
+CITY	58293	name	Oita	大分市	
+CITY	67899	name	Saiki	佐伯市	
+CITY	78093	name	Taketa	竹田市	
+CITY	81390	name	Tsukumi	津久見市	
+CITY	82618	name	Usa	宇佐市	
+CITY	82713	name	Usuki	臼杵市	
+CITY	95472	name	Bungo-Ōno	豐後大野市	
+CITY	24596	name	Fukue	福江島	
+CITY	31999	name	Hirado	平戶市	
+CITY	33695	name	Isahaya	諫早市	
+CITY	48917	name	Matsuura	松浦市	
+CITY	53822	name	Nagasaki	長崎市	
+CITY	53825	name	Nagayo	長與町	
+CITY	58286	name	Omura	大村市	
+CITY	71732	name	Sasebo	佐世保市	
+CITY	73557	name	Shimabara	島原市	
+CITY	80390	name	Togitsu	時津町	
+CITY	23644	name	Ena	惠那市	
+CITY	27231	name	Godo	神戶町	
+CITY	28461	name	Gifu	岐阜市	
+CITY	28521	name	Ginan	岐南町	
+CITY	30878	name	Hashima	羽島市	
+CITY	32733	name	Hozumi	瑞穗市	
+CITY	33959	name	Ibigawa	揖斐川町	
+CITY	34165	name	Ikeda	池田町	
+CITY	36424	name	Kakamigahara	各務原市	
+CITY	36873	name	Kani	可兒市	
+CITY	37273	name	Kasamatsu	笠松町	
+CITY	50543	name	Mino	美濃市	
+CITY	50545	name	Minokamo	美濃加茂市	
+CITY	50743	name	Mitake	御嵩町	
+CITY	50822	name	Mizunami	瑞浪市	
+CITY	53950	name	Nakatsugawa	中津川市	
+CITY	57371	name	Ono	大野町	
+CITY	58298	name	Ogaki	大垣市	
+CITY	72622	name	Seki	關市	
+CITY	78061	name	Tajimi	多治見市	
+CITY	78087	name	Takayama	高山市	
+CITY	78690	name	Tarui	垂井町	
+CITY	80413	name	Toki	土岐市	
+CITY	88092	name	Yoro	養老町	
+CITY	92879	name	Gero	下呂市	
+CITY	95568	name	Kawabe	川邊町	
+CITY	4003	name	Arida	有田市	
+CITY	28821	name	Gobo	御坊市	
+CITY	30879	name	Hashimoto	橋本市	
+CITY	33332	name	Iwade	岩出市	
+CITY	36395	name	Kainan	海南市	
+CITY	37436	name	Katsuragi	葛城町	
+CITY	38842	name	Kishigawa	貴志川町	
+CITY	53751	name	Nachikatsuura	那智勝浦町	
+CITY	73581	name	Shingu	新宮市	
+CITY	78396	name	Tanabe	田邊市	
+CITY	87442	name	Wakayama	和歌山市	
+CITY	92916	name	Minabe	南部町	
+CITY	28895	name	Gojo	五條市	
+CITY	29194	name	Gose	御所市	
+CITY	30277	name	Haibara	榛原町	
+CITY	31237	name	Heguri	平群町	
+CITY	34158	name	Ikagura	斑鳩町	
+CITY	34177	name	Ikoma	生駒市	
+CITY	35974	name	Koryo	廣陵町	
+CITY	36746	name	Kammaki	上牧町	
+CITY	37297	name	Kashiba	香芝市	
+CITY	37298	name	Kashihara	橿原市	
+CITY	37522	name	Kawai	河合町	
+CITY	54199	name	Nara	奈良市	
+CITY	56982	name	Oji	王寺町	
+CITY	58275	name	Oyodo	大淀町	
+CITY	69308	name	Sakurai	櫻井市	
+CITY	70831	name	Sango	三鄉町	
+CITY	78817	name	Tawaramoto	田原本町	
+CITY	79184	name	Tenri	天理市	
+CITY	88236	name	Yamatokoriyama	大和郡山市	
+CITY	88237	name	Yamatotakada	大和高田市	
+CITY	95462	name	Takatori	高取町	
+CITY	13365	name	Chino	茅野市	
+CITY	32651	name	Hotaka	穗高町	
+CITY	34142	name	Iida	飯田市	
+CITY	34145	name	Iiyama	飯山市	
+CITY	34408	name	Ina	伊那市	
+CITY	35975	name	Koshoku	更埴市	
+CITY	39344	name	Komagane	駒根市	
+CITY	39375	name	Komoro	小諸市	
+CITY	48603	name	Maruko	丸子町	
+CITY	48915	name	Matsumoto	松本市	
+CITY	50555	name	Minowa	箕輪町	
+CITY	53811	name	Nagano	長野市	
+CITY	53944	name	Nakano	中野市	
+CITY	57011	name	Okaya	岡谷市	
+CITY	57287	name	Omachi	大町市	
+CITY	69306	name	Saku	佐久市	
+CITY	73572	name	Shimosuwa	下諏訪町	
+CITY	73594	name	Shiojiri	鹽尻市	
+CITY	77116	name	Suwa	諏訪市	
+CITY	77126	name	Suzaka	須阪市	
+CITY	77658	name	Tobu	東部町	
+CITY	78737	name	Tatsuno	辰野町	
+CITY	80869	name	Toyoshina	豐科町	
+CITY	82040	name	Ueda	上田市	
+CITY	92886	name	Miyada	宮田村	
+CITY	93164	name	Chikuhoku	筑北村	
+CITY	95350	name	Yamagata	山形村	
+CITY	715	name	Aizubange	會津阪下町	
+CITY	717	name	Aizuwakamatsu	會津若松市	
+CITY	24545	name	Funehiki	船引町	
+CITY	24589	name	Fukushima	福島市	
+CITY	30641	name	Haramachi	原町市	
+CITY	32098	name	Hobara	保原町	
+CITY	33329	name	Iwaki	磐城市	
+CITY	33658	name	Ishikawa	石川町	
+CITY	34429	name	Inawashiro	豬苗代町	
+CITY	35973	name	Koriyama	郡山市	
+CITY	37527	name	Kawamata	川俁町	
+CITY	38889	name	Kitakata	喜多方市	
+CITY	50228	name	Miharu	三春町	
+CITY	52051	name	Motomiya	本宮市	
+CITY	54027	name	Namie	浪江町	
+CITY	55584	name	Nihommatsu	二本松市	
+CITY	67194	name	Soma	相馬市	
+CITY	73613	name	Shirakawa	白河市	
+CITY	76717	name	Sukagawa	須賀川市	
+CITY	88256	name	Yanagawa	梁川町	
+CITY	91021	name	Yabuki	矢吹町	
+CITY	92924	name	Iitate	飯館村	
+CITY	95471	name	Tamura	田村市	
+CITY	799	name	Aki	安芸市	
+CITY	34581	name	Ino	伊野町	
+CITY	35967	name	Kochi	高知市	
+CITY	52660	name	Muroto	室戶市	
+CITY	53943	name	Nakamura	中村市	
+CITY	54122	name	Nankoku	南國市	
+CITY	76743	name	Sukumo	宿毛市	
+CITY	77059	name	Susaki	須崎市	
+CITY	80730	name	Tosa	土佐市	
+CITY	80732	name	Tosashimizu	土佐清水市	
+CITY	80733	name	Tosayamada	土佐山田町	
+CITY	92917	name	Sakawa	佐川町	
+CITY	36346	name	Kagawa	香川市	
+CITY	36921	name	Kanonji	觀音寺市	
+CITY	39263	name	Kokubunji	國分寺市	
+CITY	48601	name	Marugame	丸龜市	
+CITY	50252	name	Miki	三木町	
+CITY	66059	name	Ryonan	綾南町	
+CITY	69285	name	Sakaide	坂出市	
+CITY	73518	name	Shido	贊岐市	
+CITY	77902	name	Tadotsu	多度津町	
+CITY	78074	name	Takamatsu	高松市	
+CITY	80586	name	Tonosho	土庄町	
+CITY	89484	name	Zentsuji	善通寺市	
+CITY	92880	name	Higashikagawa	東香川市	
+CITY	95601	name	Sanuki	讚岐市	
+CITY	24593	name	Fukumitsu	南礪市	
+CITY	31935	name	Himi	冰見市	
+CITY	36735	name	Kamiichi	上市町	
+CITY	39683	name	Kosugi	小杉町	
+CITY	40556	name	Kurobe	黑部市	
+CITY	52960	name	Nyuzen	入善町	
+CITY	54024	name	Namerikawa	滑川市	
+CITY	57778	name	Osawano	大澤野町	
+CITY	58210	name	Oyabe	小矢部市	
+CITY	73565	name	Shimminato	新湊市	
+CITY	78078	name	Takaoka	高岡市	
+CITY	78728	name	Tateyama	立山町	
+CITY	80534	name	Tonami	礪波市	
+CITY	80857	name	Toyama	富山市	
+CITY	82452	name	Uozu	魚津市	
+CITY	88346	name	Yatsuo	八尾町	
+CITY	95351	name	Imizu	射水市	
+CITY	805	name	Akita	秋田市	
+CITY	32450	name	Honjo	由利本莊市	
+CITY	37599	name	Kazuno	鹿角市	
+CITY	56338	name	Noshiro	能代市	
+CITY	56898	name	Oga	男鹿市	
+CITY	57289	name	Omagari	大仙市	
+CITY	58301	name	Odate	大館市	
+CITY	78077	name	Takanosu	鷹巢町	
+CITY	79174	name	Tenno	天王町	
+CITY	82084	name	Ugo	羽後町	
+CITY	88036	name	Yokote	橫手市	
+CITY	88638	name	Yuzawa	湯澤市	
+CITY	92885	name	Semboku	仙北市	
+CITY	92904	name	Katagami	瀉上市	
+CITY	22649	name	Ebino	蝦野市	
+CITY	33156	name	Hyuga	日向市	
+CITY	38943	name	Kiyotake	清武町	
+CITY	39126	name	Kobayashi	小林市	
+CITY	40466	name	Kunitomi	國富町	
+CITY	40610	name	Kushima	串間市	
+CITY	50434	name	Mimata	三股町	
+CITY	50804	name	Miyakonojo	都城市	
+CITY	50809	name	Miyazaki	宮崎市	
+CITY	55438	name	Nichinan	日南市	
+CITY	55835	name	Nobeoka	延岡市	
+CITY	67728	name	Sadowara	佐土原町	
+CITY	69262	name	Saito	西都市	
+CITY	73590	name	Shintomi	新富町	
+CITY	78075	name	Takanabe	高鍋町	
+CITY	19007	name	Chatan	北谷町	
+CITY	26577	name	Gushikawa	具志川市	
+CITY	28534	name	Ginowan	宜野灣市	
+CITY	30213	name	Haebaru	南風原町	
+CITY	32005	name	Hirara	平良市	
+CITY	33434	name	Itoman	絲滿市	
+CITY	33657	name	Ishikawa	石川市	
+CITY	33662	name	Ishigaki	石垣市	
+CITY	53838	name	Nago	名護市	
+CITY	53887	name	Naha	那霸市	
+CITY	55700	name	Nishihara	西原町	
+CITY	57031	name	Okinawa	沖繩市	
+CITY	80513	name	Tomigusuku	豐見城市	
+CITY	82510	name	Urasoe	浦添市	
+CITY	88042	name	Yomitan	讀谷村	
+CITY	91251	name	Uruma	宇流麻市	
+CITY	91255	name	Nakagusuku	中城村	
+CITY	92882	name	Ginoza	宜野座村	
+CITY	92887	name	Motobu	本部町	
+CITY	92891	name	Kadena	嘉手納町	
+CITY	93210	name	Miyakojima	宮古島市	
+CITY	3497	name	Aomori	青森市	
+CITY	29203	name	Goshogawara	五所川原市	
+CITY	30173	name	Hachinohe	八戶市	
+CITY	32000	name	Hiraka	平川市	
+CITY	32016	name	Hirosaki	弘前市	
+CITY	38952	name	Kizukuri	木造町	
+CITY	40557	name	Kuroishi	黑石市	
+CITY	50692	name	Misawa	三澤市	
+CITY	52758	name	Mutsu	陸奧市	
+CITY	54029	name	Namioka	南岡市	
+CITY	80839	name	Towada	十和田市	
+CITY	92884	name	Tsugaru	津輕市	
+CITY	31845	name	Hikone	彥根市	
+CITY	31980	name	Hino	日野町	
+CITY	35971	name	Konan	湖南市	
+CITY	39631	name	Kosei	湖南市	
+CITY	40599	name	Kusatsu	草津市	
+CITY	50451	name	Minakuchi	甲賀市	
+CITY	51861	name	Moriyama	守山市	
+CITY	53806	name	Nagahama	長濱市	
+CITY	56350	name	Notogawa	東近江市	
+CITY	58276	name	Otsu	大津市	
+CITY	58287	name	Omihachiman	近江八幡市	
+CITY	66693	name	Ritto	栗東市	
+CITY	73523	name	Shiga	滋賀市	
+CITY	88370	name	Yokaichi	八日市	
+CITY	88665	name	Yasu	野洲市	
+CITY	91253	name	Takashima	高島市	
+CITY	92878	name	Maibara	米原市	
+CITY	92909	name	Taga	多賀町	
+CITY	93197	name	Toyosato	豐鄉町	
+CITY	93199	name	Kōka	甲賀市	
+CITY	93200	name	Higashiōmi	東近江市	
+CITY	463	name	Ago	志摩市	
+CITY	32039	name	Hisai	久居市	
+CITY	33683	name	Ise	伊勢市	
+CITY	36730	name	Kameyama	龜山市	
+CITY	39374	name	Komono	菰野町	
+CITY	40397	name	Kumano	熊野市	
+CITY	40659	name	Kuwana	桑名市	
+CITY	48916	name	Matsusaka	松阪市	
+CITY	49451	name	Meiwa	明和町	
+CITY	53732	name	Nabari	名張市	
+CITY	58158	name	Owase	尾鷲市	
+CITY	77133	name	Suzuka	鈴鹿市	
+CITY	77660	name	Toin	東員町	
+CITY	80328	name	Toba	鳥羽市	
+CITY	81384	name	Tsu	津市	
+CITY	82049	name	Ueno	上野市	
+CITY	88032	name	Yokkaichi	四日市市	
+CITY	91256	name	Kawagoe	川越町	
+CITY	95585	name	Minamiise	南伊勢町	
+CITY	95586	name	Asahi	朝日町	
+CITY	21707	name	Daito	大東市	
+CITY	23975	name	Esashi	江刺市	
+CITY	30554	name	Hanamaki	花卷市	
+CITY	33321	name	Iwate	岩手町	
+CITY	33996	name	Ichinohe	一戶町	
+CITY	33998	name	Ichinoseki	一關市	
+CITY	36661	name	Kamaishi	釜石市	
+CITY	38888	name	Kitakami	北上市	
+CITY	40321	name	Kuji	久慈市	
+CITY	50803	name	Miyako	宮古市	
+CITY	50824	name	Mizusawa	水澤市	
+CITY	51857	name	Morioka	盛岡市	
+CITY	55670	name	Ninohe	二戶市	
+CITY	57970	name	Otsuchi	大槌町	
+CITY	58299	name	Ofunato	大船渡市	
+CITY	64270	name	Rikuzentakata	陸前高田市	
+CITY	73654	name	Shiwa	紫波町	
+CITY	73659	name	Shizukuishi	雫石町	
+CITY	78103	name	Takizawa	瀧澤市	
+CITY	80582	name	Tono	遠野市	
+CITY	88177	name	Yahaba	矢巾町	
+CITY	88225	name	Yamada	山田町	
+CITY	3136	name	Annaka	安中市	
+CITY	5190	name	Azuma	東村	
+CITY	24604	name	Fujioka	藤岡市	
+CITY	24609	name	Fujimi	富士見村	
+CITY	26675	name	Gumma	群馬	
+CITY	30840	name	Haruna	高崎市	
+CITY	33674	name	Isesaki	伊勢崎市	
+CITY	37269	name	Kasakake	笠懸町	
+CITY	38814	name	Kiryu	桐生市	
+CITY	46610	name	Maebashi	前橋市	
+CITY	53026	name	Numata	沼田市	
+CITY	53945	name	Nakanojo	中之條町	
+CITY	55721	name	Nitta	新田町	
+CITY	57462	name	Ora	邑樂郡	
+CITY	58279	name	Ota	太田市	
+CITY	58289	name	Omama	大間間町	
+CITY	58292	name	Oizumi	大泉町	
+CITY	69283	name	Sakai	境町	
+CITY	73514	name	Shibukawa	澀川市	
+CITY	78082	name	Takasaki	高崎市	
+CITY	78297	name	Tamamura	玉村町	
+CITY	78727	name	Tatebayashi	館林市	
+CITY	80516	name	Tomioka	富岡市	
+CITY	88098	name	Yoshii	吉井町	
+CITY	93196	name	Higashiagatsuma	東吾妻町	
+CITY	95567	name	Midori	綠市	
+CITY	716	name	Aizumi	藍住町	
+CITY	2860	name	Anan	阿南市	
+CITY	33660	name	Ishii	石井町	
+CITY	34164	name	Ikeda	池田町	
+CITY	36756	name	Kamojima	吉野川市	
+CITY	38887	name	Kitajima	北島町	
+CITY	39355	name	Komatsushima	小松島市	
+CITY	54277	name	Naruto	鳴門市	
+CITY	80426	name	Tokushima	德島市	
+CITY	87456	name	Waki	美馬市	
+CITY	92892	name	Yoshinogawa	吉野川市	
+CITY	92922	name	Miyoshi	三好市	
+CITY	95569	name	Kaiyō	海陽町	
+CITY	31768	name	Higashine	東根市	
+CITY	36367	name	Kahoku	河北町	
+CITY	36740	name	Kaminoyama	上山市	
+CITY	37531	name	Kawanishi	川西町	
+CITY	52615	name	Murayama	村山市	
+CITY	53808	name	Nagai	長井市	
+CITY	54155	name	Nanyo	南陽市	
+CITY	56506	name	Obanazawa	尾花澤市	
+CITY	67820	name	Sagae	寒河江市	
+CITY	69289	name	Sakata	酒田市	
+CITY	73584	name	Shinjo	新庄市	
+CITY	78070	name	Takahata	高畠町	
+CITY	79153	name	Tendo	天童市	
+CITY	81399	name	Tsuruoka	鶴岡市	
+CITY	88050	name	Yonezawa	米澤市	
+CITY	88227	name	Yamagata	山形市	
+CITY	88639	name	Yuza	遊佐町	
+CITY	24595	name	Fukui	福井市	
+CITY	30839	name	Harue	春江町	
+CITY	37438	name	Katsuyama	勝山市	
+CITY	48608	name	Maruoka	丸岡町	
+CITY	50266	name	Mikuni	坂井市	
+CITY	56504	name	Obama	小濱市	
+CITY	58283	name	Ono	大野市	
+CITY	67606	name	Sabae	鯖江市	
+CITY	78088	name	Takefu	武生市	
+CITY	81396	name	Tsuruga	敦賀市	
+CITY	93161	name	Wakasa	若狹町	
+CITY	2695	name	Ami	阿見町	
+CITY	13484	name	Chiyoda	千代田町	
+CITY	21697	name	Daigo	大子町	
+CITY	22799	name	Edosaki	稻敷市	
+CITY	24602	name	Fujishiro	藤代市	
+CITY	30860	name	Hasaki	神棲市	
+CITY	32047	name	Hitachi	日立市	
+CITY	32048	name	Hitachinaka	常陸那珂市	
+CITY	32049	name	Hitachiota	常陸太田市	
+CITY	32238	name	Hokota	鉾田市	
+CITY	33323	name	Iwase	岩濑市	
+CITY	33330	name	Iwai	岩井市	
+CITY	33512	name	Itako	潮來市	
+CITY	33653	name	Ishioka	石岡市	
+CITY	33661	name	Ishige	石下町	
+CITY	33942	name	Ibaraki	茨城町	
+CITY	34405	name	Ina	伊奈町	
+CITY	36743	name	Kamisu	神栖市	
+CITY	37271	name	Kasama	笠間市	
+CITY	37300	name	Kashima	鹿嶋市	
+CITY	37357	name	Kasumigaura	霞浦市	
+CITY	38886	name	Kitaibaraki	北茨城市	
+CITY	39199	name	Koga	古河市	
+CITY	40329	name	Kukizaki	莖崎町	
+CITY	47013	name	Makabe	櫻川市	
+CITY	50551	name	Minori	美野里町	
+CITY	50760	name	Mito	水戶市	
+CITY	50772	name	Mitsukaido	常總市	
+CITY	51860	name	Moriya	守谷市	
+CITY	53936	name	Naka	那珂市	
+CITY	57311	name	Omiya	常陸大宮市	
+CITY	58303	name	Oarai	大洗町	
+CITY	66066	name	Ryugasaki	龍崎市	
+CITY	69282	name	Sakai	境町	
+CITY	71491	name	Sanwa	三和町	
+CITY	73567	name	Shimodate	下館市	
+CITY	73573	name	Shimotsuma	下妻市	
+CITY	75510	name	Sowa	古河市	
+CITY	78067	name	Takahagi	高萩市	
+CITY	80405	name	Tokai	東海村	
+CITY	80523	name	Tomobe	笠間市	
+CITY	80549	name	Tone	利根町	
+CITY	80663	name	Toride	取手市	
+CITY	81387	name	Tsuchiura	土浦市	
+CITY	81388	name	Tsukuba	筑波市	
+CITY	82631	name	Ushiku	牛久市	
+CITY	88154	name	Yachiyo	八千代町	
+CITY	88406	name	Yasato	石岡市	
+CITY	88544	name	Yuki	結城市	
+CITY	92901	name	Inashiki	稻敷市	
+CITY	92906	name	Hitachiomiya	常陸大宮市	
+CITY	92918	name	Bando	坂東市	
+CITY	29997	name	Hofu	防府市	
+CITY	30255	name	Hagi	萩市	
+CITY	31843	name	Hikari	光市	
+CITY	33328	name	Iwakuni	岩國市	
+CITY	40284	name	Kudamatsu	下松市	
+CITY	50491	name	Mine	美禰市	
+CITY	53823	name	Nagato	長門市	
+CITY	56896	name	Ogori	小郡町	
+CITY	57373	name	Onoda	小野田市	
+CITY	71493	name	Sanyo	山陽小野田市	
+CITY	73570	name	Shimonoseki	下關市	
+CITY	73586	name	Shinnanyo	新南陽市	
+CITY	80427	name	Tokuyama	德山市	
+CITY	80871	name	Toyoura	下關市	
+CITY	81965	name	Ube	宇部市	
+CITY	88228	name	Yamaguchi	山口市	
+CITY	88260	name	Yanai	柳井市	
+CITY	92923	name	Shunan	周南市	
+CITY	23781	name	Enzan	鹽山市	
+CITY	24601	name	Fujiyoshida	富士吉田市	
+CITY	33688	name	Isawa	笛吹市	
+CITY	35969	name	Kofu	甲府市	
+CITY	55692	name	Nirasaki	韮崎市	
+CITY	57971	name	Otsuki	大月市	
+CITY	66032	name	Ryuo	甲斐市	
+CITY	81395	name	Tsuru	都留市	
+CITY	82050	name	Uenohara	上野原市	
+CITY	88229	name	Yamanashi	山梨市	
+CITY	95464	name	Koshu	甲州市	
+CITY	34336	name	Imari	伊萬里市	
+CITY	36949	name	Kanzaki	神埼市	
+CITY	37101	name	Karatsu	唐津市	
+CITY	37299	name	Kashima	鹿島市	
+CITY	37536	name	Kawasoe	川副町	
+CITY	67815	name	Saga	佐賀市	
+CITY	78092	name	Takeo	武雄市	
+CITY	78111	name	Taku	多久市	
+CITY	80741	name	Tosu	鳥栖市	
+CITY	82541	name	Ureshino	嬉野市	
+CITY	88235	name	Yamato	大和町	
+CITY	95467	name	Ogi	小城市	
+CITY	27232	name	Gotsu	江津市	
+CITY	30446	name	Hamada	濱田市	
+CITY	31844	name	Hikawa	斐川町	
+CITY	32006	name	Hirata	平田市	
+CITY	33244	name	Izumo	出雲市	
+CITY	48771	name	Masuda	益田市	
+CITY	48914	name	Matsue	松江市	
+CITY	56781	name	Oda	大田市	
+CITY	88664	name	Yasugi	安來市	
+CITY	92874	name	Unnan	雲南市	
+CITY	93211	name	Taisha	出雲大社	
+CITY	40522	name	Kurayoshi	倉吉市	
+CITY	69286	name	Sakaiminato	境港市	
+CITY	80768	name	Tottori	鳥取市	
+CITY	88047	name	Yonago	米子市	
+CITY	92873	name	Hoki	伯耆町	
+CITY	92942	name	Daisen	大山町	
+NATION	99	name	Jordan	約旦	
+NATION	99	dem	Jordanian	約旦人	
+NATION	102	name	Kuwait	科威特	
+NATION	102	dem	Kuwaiti	科威特人	
+NATION	103	name	Kyrgyzstan	吉爾吉斯	
+NATION	103	dem	Kyrgyz	吉爾吉斯人	
+NATION	104	name	Laos	寮國	
+NATION	104	dem	Lao	寮國人	
+NATION	106	name	Lebanon	黎巴嫩	
+NATION	106	dem	Lebanese	黎巴嫩人	
+NATION	116	name	Malaysia	馬來西亞	
+NATION	116	dem	Malaysian	馬來西亞人	
+NATION	117	name	Maldives	馬爾地夫	
+NATION	117	dem	Maldivian	馬爾地夫人	
+NATION	126	name	Mongolia	蒙古	
+NATION	126	dem	Mongolian	蒙古人	
+NATION	130	name	Myanmar	緬甸	
+NATION	130	dem	Burman	緬甸人	
+NATION	132	name	Nepal	尼泊爾	
+NATION	132	dem	Nepali	尼泊爾人	
+NATION	139	name	North Korea	北韓	
+NATION	139	dem	North Korean	北韓人	
+NATION	142	name	Oman	阿曼	
+NATION	142	dem	Omani	阿曼人	
+NATION	143	name	Pakistan	巴基斯坦	
+NATION	143	dem	Pakistani	巴基斯坦人	
+NATION	144	name	Palestine	巴勒斯坦	
+NATION	144	dem	Palestinian	巴勒斯坦人	
+NATION	152	name	Qatar	卡達	
+NATION	152	dem	Qatari	卡達人	
+NATION	163	name	Saudi Arabia	沙烏地阿拉伯	
+NATION	163	dem	Saudi	沙烏地阿拉伯人	
+NATION	169	name	Singapore	新加坡	
+NATION	169	dem	Singaporean	新加坡人	
+NATION	177	short		韓國	遊戲用英文國名查找，name 保留英文
+NATION	177	dem	South Korean	韓國人	
+STATE	2722	name	Seoul	首爾特別市	
+STATE	2723	name	Busan	釜山廣域市	
+STATE	2724	name	Incheon	仁川廣域市	
+STATE	2725	name	Daegu	大邱廣域市	
+STATE	2726	name	Daejeon	大田廣域市	
+STATE	2727	name	Gwangju	光州廣域市	
+STATE	2728	name	Gyeonggi	京畿道	
+STATE	2729	name	Ulsan	蔚山廣域市	
+STATE	2730	name	Jeollabuk	全羅北道	
+STATE	2731	name	Chungcheongbuk	忠清北道	
+STATE	2732	name	Gyeongsangnam	慶尚南道	
+STATE	2733	name	Chungcheongnam	忠清南道	
+STATE	2734	name	Jeollanam	全羅南道	
+STATE	2735	name	Jeju	濟州島	
+STATE	2736	name	Gyeongsangbuk	慶尚北道	
+STATE	2737	name	Gangwon	江原道	
+STATE	3396	name	Sejong	世宗特別自治市	
+CITY	38397	name	Kijang	機張郡	
+CITY	36860	name	Ganghwado	江華島	
+CITY	33154	name	Hwawon	華原	
+CITY	3186	name	Anseong	安城市	
+CITY	3189	name	Ansan	安山市	
+CITY	3310	name	Anyang	安養市	
+CITY	13350	name	Jinjeopeup	榛接邑	
+CITY	13553	name	Chongok	全谷邑	
+CITY	30553	name	Hanam	河南市	
+CITY	32148	name	Hoechon	檜泉邑	
+CITY	33150	name	Hwado	和道邑	
+CITY	34000	name	Icheon	利川市	
+CITY	38388	name	Kihung	器興邑	
+CITY	38512	name	Gimpo	金浦市	
+CITY	39818	name	Goyang	高陽市	
+CITY	40414	name	Kumchon	金川郡	
+CITY	40478	name	Gunpo	軍浦市	
+CITY	40541	name	Guri	九里市	
+CITY	40694	name	Gwacheon	果川市	
+CITY	40706	name	Gwangmyeong	光明市	
+CITY	52581	name	Munsan	坡州市	
+CITY	54049	name	Namyangju	南楊州市	
+CITY	57775	name	Osan	烏山市	
+CITY	59792	name	Pocheon	抱川市	
+CITY	61243	name	Pubal	夫鉢邑	
+CITY	61249	name	Bucheon	富川市	
+CITY	61661	name	Pyeongtaek	平澤市	
+CITY	62011	name	Baengnyeongdo	白翎島	
+CITY	67200	name	Seongnam	城南市	
+CITY	73528	name	Siheung	始興市	
+CITY	76714	name	Suji	水枝邑	
+CITY	77904	name	Taean	泰安郡	
+CITY	80557	name	Dongducheon	東豆川市	
+CITY	81933	name	Uijeongbu	議政府市	
+CITY	82823	name	Uiwang	義王市	
+CITY	87319	name	Wabu	瓦阜邑	
+CITY	88062	name	Yongin	龍仁市	
+CITY	88372	name	Yeoju	驪州市	
+CITY	90925	name	Paju	坡州市	
+CITY	90926	name	Yangju	楊州市	
+CITY	90987	name	Ilsan	高陽市	
+CITY	92787	name	Hwaseong	華城市	
+CITY	92867	name	Cheongpyeong	加平郡	
+CITY	55946	name	Nongso	農所邑	
+CITY	82185	name	Ulsan	蔚山	
+CITY	13552	name	Jeongeup	井邑市	
+CITY	18403	name	Jeonju	全州市	
+CITY	34185	name	Iksan	益山市	
+CITY	38506	name	Gimje	金堤市	
+CITY	39147	name	Gochang	高敞郡	
+CITY	40481	name	Gunsan	群山市	
+CITY	54046	name	Namwon	南原市	
+CITY	61242	name	Buan	扶安郡	
+CITY	13333	name	Jincheon	鎮川郡	
+CITY	13663	name	Chungju	忠州市	
+CITY	18400	name	Cheongju	清州市	
+CITY	19112	name	Jecheon	堤川市	
+CITY	57014	name	Okcheon	沃川郡	
+CITY	88056	name	Yeongdong	永同郡	
+CITY	90924	name	Gyeryong	雞龍市	
+CITY	13351	name	Jinju	晉州市	
+CITY	13374	name	Chinyeong	進永邑	
+CITY	18794	name	Jangseungpo	長承浦市	
+CITY	35976	name	Geoje	巨濟市	
+CITY	38503	name	Gimhae	金海市	
+CITY	39146	name	Geochang	居昌郡	
+CITY	39618	name	Goseong	固城郡	
+CITY	50682	name	Miryang	密陽市	
+CITY	53783	name	Naeso	內西邑	
+CITY	67680	name	Sacheon	泗川市	
+CITY	74245	name	Sinhyeon	新縣邑	
+CITY	80567	name	Tongyeong	統營市	
+CITY	82317	name	Ungsang	熊上邑	
+CITY	88112	name	Yangsan	梁山市	
+CITY	4351	name	Asan	牙山市	
+CITY	13501	name	Chochiwon	鳥致院邑	
+CITY	18397	name	Cheonan	天安市	
+CITY	32446	name	Hongseong	洪城郡	
+CITY	39448	name	Gongju	公州市	
+CITY	40430	name	Geumsan	錦山郡	
+CITY	55952	name	Nonsan	論山市	
+CITY	60577	name	Boryeong	保寧市	
+CITY	61641	name	Puyo	扶餘郡	
+CITY	67199	name	Songhwan	成歡邑	
+CITY	67202	name	Seosan	瑞山市	
+CITY	77905	name	Taean	泰安郡	
+CITY	77910	name	Taesan	大山邑	
+CITY	78455	name	Dangjin	唐津市	
+CITY	88066	name	Yonmu	鍊武邑	
+CITY	88701	name	Yesan	禮山郡	
+CITY	30216	name	Haenam	海南郡	
+CITY	33153	name	Hwasun	和順郡	
+CITY	40707	name	Kwangyang Up	光陽邑	
+CITY	40708	name	Gwangyang	光陽市	
+CITY	51076	name	Mokpo	木浦市	
+CITY	53935	name	Naju	羅州市	
+CITY	61749	name	Polgyo	筏橋邑	
+CITY	76898	name	Suncheon	順天市	
+CITY	88059	name	Yeonggwang	靈光郡	
+CITY	88121	name	Yeosu	麗水市	
+CITY	2332	name	Aeweoleup	涯月邑	
+CITY	19126	name	Jeju	濟州市	
+CITY	67196	name	Seogwipo	南濟州郡	
+CITY	2950	name	Andong	安東市	
+CITY	3013	name	Angangeup	安康邑	
+CITY	30001	name	Hunghae	興海邑	
+CITY	31096	name	Hayang	河陽邑	
+CITY	35979	name	Uiseong	義城郡	
+CITY	38501	name	Gimcheon	金泉市	
+CITY	40419	name	Gumi	龜尾市	
+CITY	40714	name	Gyeongju	慶州市	
+CITY	40716	name	Gyeongsan	慶山市	
+CITY	52566	name	Mungyeong	聞慶市	
+CITY	56736	name	Ochon	烏川邑	
+CITY	58267	name	Odong	外東邑	
+CITY	59878	name	Pohang	浦項市	
+CITY	67201	name	Sonsan	善山邑	
+CITY	70826	name	Sangju	尚州市	
+CITY	87360	name	Chilgok	漆谷郡	
+CITY	88118	name	Yeongju	榮州市	
+CITY	88120	name	Yonil	延日邑	
+CITY	88279	name	Yecheon	醴泉郡	
+CITY	88377	name	Yeongcheon	永川市	
+CITY	13658	name	Chuncheon	春川市	
+CITY	32441	name	Hongcheon	洪川郡	
+CITY	36863	name	Gangneung	江陵市	
+CITY	67197	name	Sokcho	束草市	
+CITY	69644	name	Samcheok	三陟市	
+CITY	77906	name	Taebaek	太白市	
+CITY	80560	name	Donghae	東海市	
+CITY	87260	name	Wonju	原州市	
+CITY	88119	name	Yeongwol	寧越郡	
+CITY	90922	name	Sejong	世宗市	
+NATION	179	name	Sri Lanka	斯里蘭卡	
+NATION	179	dem	Sri Lankan	斯里蘭卡人	
+NATION	187	name	Syria	敘利亞	
+NATION	187	dem	Syrian	敘利亞人	
+NATION	189	name	Tajikistan	塔吉克	
+NATION	189	dem	Tajik	塔吉克人	
+NATION	191	name	Thailand	泰國	
+NATION	191	dem	Thai	泰國人	
+NATION	194	name	Philippines	菲律賓	
+NATION	194	dem	Filipino	菲律賓人	
+NATION	200	name	Turkmenistan	土庫曼	
+NATION	200	dem	Turkmen	土庫曼人	
+NATION	205	name	United Arab Emirates	阿拉伯聯合大公國	
+NATION	205	dem	Emirati	阿聯人	
+NATION	208	name	Uzbekistan	烏茲別克	
+NATION	208	dem	Uzbek	烏茲別克人	
+NATION	211	name	Vietnam	越南	
+NATION	211	dem	Vietnamese	越南人	
+NATION	214	name	Yemen	葉門	
+NATION	214	dem	Yemeni	葉門人	
+NATION	237	name	Hong Kong	香港	
+NATION	237	dem	Hongkonger	香港人	
+NATION	238	name	Macau	澳門	
+NATION	238	dem	Macanese	澳門人	
+NATION	2	name	Albania	阿爾巴尼亞	
+NATION	2	dem	Albanian	阿爾巴尼亞人	
+NATION	5	name	Andorra	安道爾	
+NATION	5	dem	Andorran	安道爾人	
+NATION	10	name	Armenia	亞美尼亞	
+NATION	10	dem	Armenian	亞美尼亞人	
+NATION	13	short		奧地利	遊戲用英文國名查找，name 保留英文
+NATION	13	dem	Austrian	奧地利人	
+NATION	14	short		亞塞拜然	遊戲用英文國名查找，name 保留英文
+NATION	14	dem	Azeri	亞塞拜然人	
+NATION	19	name	Belarus	白俄羅斯	
+NATION	19	dem	Belarusian	白俄羅斯人	
+NATION	20	short		比利時	遊戲用英文國名查找，name 保留英文
+NATION	20	dem	Belgian	比利時人	
+NATION	26	name	Bosnia & Herzegovina	波士尼亞與赫塞哥維納	
+NATION	26	dem	Bosnian	波赫人	
+NATION	31	name	Bulgaria	保加利亞	
+NATION	31	dem	Bulgarian	保加利亞人	
+NATION	48	name	Croatia	克羅埃西亞	
+NATION	48	dem	Croatian	克羅埃西亞人	
+NATION	50	name	Cyprus	賽普勒斯	
+NATION	50	dem	Cypriot	賽普勒斯人	
+NATION	51	short		捷克	遊戲用英文國名查找，name 保留英文
+NATION	51	dem	Czech	捷克人	
+NATION	53	name	Denmark	丹麥	
+NATION	53	dem	Danish	丹麥人	
+NATION	61	short		英格蘭	遊戲用英文國名查找，name 保留英文
+NATION	61	dem	English	英格蘭人	
+NATION	64	name	Estonia	愛沙尼亞	
+NATION	64	dem	Estonian	愛沙尼亞人	
+NATION	66	name	North Macedonia	北馬其頓	
+NATION	66	short	Macedonia	北馬其頓	
+NATION	66	dem	Macedonian	北馬其頓人	
+NATION	67	name	Faroe Islands	法羅群島	
+NATION	67	dem	Faroese	法羅群島人	
+NATION	69	name	Finland	芬蘭	
+NATION	69	dem	Finnish	芬蘭人	
+NATION	70	short		法國	遊戲用英文國名查找，name 保留英文
+NATION	70	dem	French	法國人	
+NATION	73	name	Georgia	喬治亞	
+NATION	73	dem	Georgian	喬治亞人	
+NATION	74	short		德國	遊戲用英文國名查找，name 保留英文
+NATION	74	dem	German	德國人	
+NATION	76	name	Greece	希臘	
+NATION	76	dem	Greek	希臘人	
+NATION	85	short	Netherlands	荷蘭	遊戲用英文國名查找，name 保留英文
+NATION	85	dem	Dutch	荷蘭人	
+NATION	88	name	Hungary	匈牙利	
+NATION	88	dem	Hungarian	匈牙利人	
+NATION	89	name	Iceland	冰島	
+NATION	89	dem	Icelandic	冰島人	
+NATION	95	short		義大利	遊戲用英文國名查找，name 保留英文
+NATION	95	dem	Italian	義大利人	
+NATION	100	name	Kazakhstan	哈薩克	
+NATION	100	dem	Kazakh	哈薩克人	
+NATION	105	name	Latvia	拉脫維亞	
+NATION	105	dem	Latvian	拉脫維亞人	
+NATION	110	name	Liechtenstein	列支敦斯登	
+NATION	110	dem	Liechtensteiner	列支敦斯登人	
+NATION	111	name	Lithuania	立陶宛	
+NATION	111	dem	Lithuanian	立陶宛人	
+NATION	112	name	Luxembourg	盧森堡	
+NATION	112	dem	Luxembourger	盧森堡人	
+NATION	119	name	Malta	馬爾他	
+NATION	119	dem	Maltese	馬爾他人	
+NATION	125	name	Moldova	摩爾多瓦	
+NATION	125	dem	Moldovan	摩爾多瓦人	
+NATION	140	name	Northern Ireland	北愛爾蘭	
+NATION	140	dem	Northern Irish	北愛爾蘭人	
+NATION	141	name	Norway	挪威	
+NATION	141	dem	Norwegian	挪威人	
+NATION	149	name	Poland	波蘭	
+NATION	149	dem	Polish	波蘭人	
+NATION	150	name	Portugal	葡萄牙	
+NATION	150	dem	Portuguese	葡萄牙人	
+NATION	153	name	Ireland	愛爾蘭	
+NATION	153	dem	Irish	愛爾蘭人	
+NATION	155	name	Romania	羅馬尼亞	
+NATION	155	dem	Romanian	羅馬尼亞人	
+NATION	156	name	Russia	俄羅斯	
+NATION	156	dem	Russian	俄羅斯人	
+NATION	162	name	San Marino	聖馬利諾	
+NATION	162	dem	Sammarinese	聖馬利諾人	
+NATION	164	name	Scotland	蘇格蘭	
+NATION	164	dem	Scottish	蘇格蘭人	
+NATION	166	name	Serbia	塞爾維亞	
+NATION	166	dem	Serbian	塞爾維亞人	
+NATION	171	name	Slovakia	斯洛伐克	
+NATION	171	dem	Slovak	斯洛伐克人	
+NATION	172	name	Slovenia	斯洛維尼亞	
+NATION	172	dem	Slovene	斯洛維尼亞人	
+NATION	178	short		西班牙	遊戲用英文國名查找，name 保留英文
+NATION	178	dem	Spanish	西班牙人	
+NATION	185	name	Sweden	瑞典	
+NATION	185	dem	Swedish	瑞典人	
+NATION	186	name	Switzerland	瑞士	
+NATION	186	dem	Swiss	瑞士人	
+NATION	199	name	Turkey	土耳其	
+NATION	199	dem	Turkish	土耳其人	
+NATION	204	name	Ukraine	烏克蘭	
+NATION	204	dem	Ukrainian	烏克蘭人	
+NATION	212	name	Wales	威爾斯	
+NATION	212	dem	Welsh	威爾斯人	
+NATION	223	name	Monaco	摩納哥	
+NATION	223	dem	Monégasque	摩納哥人	
+NATION	225	name	Vatican City	梵蒂岡	
+NATION	225	dem	Vatican	梵蒂岡人	
+NATION	227	name	Montenegro	蒙特內哥羅	
+NATION	227	dem	Montenegrin	蒙特內哥羅人	
+NATION	230	name	Kosovo	科索沃	
+NATION	230	dem	Kosovar	科索沃人	
+NATION	234	name	Gibraltar	直布羅陀	
+NATION	234	dem	Gibraltarian	直布羅陀人	
+NATION	240	name	Azores	亞速爾群島	
+NATION	240	dem	Azorean	亞速爾群島人	
+NATION	241	name	Madeira	馬德拉	
+NATION	241	dem	Madeiran	馬德拉人	
+NATION	245	name	Guernsey	耿西	
+NATION	245	dem	Channel Islander (Guernsey)	耿西人	
+NATION	246	short		澤西島	遊戲用英文國名查找，name 保留英文
+NATION	246	dem	Channel Islander (Jersey)	澤西島人	
+NATION	247	name	Isle of Man	曼島	
+NATION	247	dem	Manx	曼島人	
+NATION	248	name	Åland	奧蘭群島	
+NATION	248	dem	Ålander	奧蘭群島人	
+NATION	7	name	Anguilla	安奎拉	
+NATION	7	dem	Anguillan	安奎拉人	
+NATION	8	name	Antigua & Barbuda	安地卡及巴布達	
+NATION	8	dem	Antiguan	安地卡及巴布達人	
+NATION	11	short		阿魯巴	遊戲用英文國名查找，name 保留英文
+NATION	11	dem	Aruban	阿魯巴人	
+NATION	15	name	Bahamas	巴哈馬	
+NATION	15	dem	Bahaman	巴哈馬人	
+NATION	18	name	Barbados	巴貝多	
+NATION	18	dem	Barbadian	巴貝多人	
+NATION	21	name	Belize	貝里斯	
+NATION	21	dem	Belizean	貝里斯人	
+NATION	23	name	Bermuda	百慕達	
+NATION	23	dem	Bermudan	百慕達人	
+NATION	29	name	British Virgin Islands	英屬維京群島	
+NATION	29	dem	British Virgin Islander	英屬維京群島人	
+NATION	36	short		加拿大	遊戲用英文國名查找，name 保留英文
+NATION	36	dem	Canadian	加拿大人	
+STATE	678	name	Ontario	安大略省	
+STATE	679	name	Québec	魁北克省	
+STATE	680	name	British Columbia	英屬哥倫比亞省	
+STATE	681	name	Alberta	亞伯達省	
+STATE	682	name	Manitoba	曼尼托巴省	
+STATE	683	name	Nova Scotia	新斯科細亞省	
+STATE	684	name	Saskatchewan	薩克其萬省	
+STATE	685	name	Newfoundland & Labrador	紐芬蘭與拉布拉多省	
+STATE	686	name	New Brunswick	新布藍茲維省	
+STATE	687	name	Prince Edward Island	愛德華王子島省	
+STATE	688	name	Yukon	育空地區	
+STATE	689	name	Northwest Territories	西北地區	
+STATE	690	name	Nunavut	努納福特地區	
+NATION	38	name	Cayman Islands	開曼群島	
+NATION	38	dem	Caymanian	開曼群島人	
+NATION	47	name	Costa Rica	哥斯大黎加	
+NATION	47	dem	Costa Rican	哥斯大黎加人	
+NATION	49	short		古巴	遊戲用英文國名查找，name 保留英文
+NATION	49	dem	Cuban	古巴人	
+NATION	55	name	Dominica	多米尼克	
+NATION	55	dem	Dominican (Dominica)	多米尼克人	
+NATION	56	short		多明尼加	遊戲用英文國名查找，name 保留英文
+NATION	56	dem	Dominican	多明尼加人	
+NATION	60	name	El Salvador	薩爾瓦多	
+NATION	60	dem	Salvadoran	薩爾瓦多人	
+NATION	71	name	French Guiana	法屬圭亞那	
+NATION	71	dem	French Guianese	法屬圭亞那人	
+NATION	77	name	Grenada	格瑞那達	
+NATION	77	dem	Grenadan	格瑞那達人	
+NATION	78	name	Guadeloupe	瓜地洛普	
+NATION	78	dem	Guadeloupian	瓜地洛普人	
+NATION	80	name	Guatemala	瓜地馬拉	
+NATION	80	dem	Guatemalan	瓜地馬拉人	
+NATION	83	name	Guyana	蓋亞那	
+NATION	83	dem	Guyanese	蓋亞那人	
+NATION	84	name	Haiti	海地	
+NATION	84	dem	Haitian	海地人	
+NATION	86	name	Honduras	宏都拉斯	
+NATION	86	dem	Honduran	宏都拉斯人	
+NATION	97	name	Jamaica	牙買加	
+NATION	97	dem	Jamaican	牙買加人	
+NATION	120	name	Martinique	馬丁尼克	
+NATION	120	dem	Martiniquais	馬丁尼克人	
+NATION	124	short		墨西哥	遊戲用英文國名查找，name 保留英文
+NATION	124	dem	Mexican	墨西哥人	
+STATE	2018	name	México	墨西哥州	
+STATE	2019	name	Jalisco	哈利斯科州	
+STATE	2020	name	Chihuahua	奇瓦瓦州	
+STATE	2021	name	Puebla	普埃布拉州	
+STATE	2022	name	Baja California	下加利福尼亞州	
+STATE	2023	name	Nuevo León	新萊昂州	
+STATE	2024	name	Guanajuato	瓜納華托州	
+STATE	2025	name	Yucatan	尤卡坦州	
+STATE	2026	name	San Luis Potosí	聖路易斯波托西州	
+STATE	2027	name	Aguascalientes	阿瓜斯卡連特斯州	
+STATE	2028	name	Guerrero	格雷羅州	
+STATE	2029	name	Coahuila	科阿韋拉州	
+STATE	2030	name	Querétaro	克雷塔羅州	
+STATE	2031	name	Sonora	索諾拉州	
+STATE	2032	name	Michoacan	米卻肯州	
+STATE	2033	name	Sinaloa	錫那羅亞州	
+STATE	2034	name	Veracruz	韋拉克魯斯州	
+STATE	2035	name	Quintana Roo	金塔納羅奧州	
+STATE	2036	name	Tamaulipas	塔毛利帕斯州	
+STATE	2037	name	Chiapas	恰帕斯州	
+STATE	2038	name	Durango	杜蘭戈州	
+STATE	2039	name	Tabasco	塔巴斯科州	
+STATE	2040	name	Morelos	莫雷洛斯州	
+STATE	2041	name	Hidalgo	伊達爾戈州	
+STATE	2042	name	Nayarit	納亞里特州	
+STATE	2043	name	Oaxaca	瓦哈卡州	
+STATE	2044	name	Campeche	坎佩切州	
+STATE	2045	name	Baja California Sur	南下加利福尼亞州	
+STATE	2046	name	Colima	科利馬州	
+STATE	2047	name	Zacatecas	薩卡特卡斯州	
+STATE	2048	name	Tlaxcala	特拉斯卡拉州	
+STATE	3317	name	Distrito Federal de México	墨西哥城	
+NATION	133	name	Netherlands Antilles	荷屬安地列斯	
+NATION	133	dem	Dutch Antillean	荷屬安地列斯人	
+NATION	136	short		尼加拉瓜	遊戲用英文國名查找，name 保留英文
+NATION	136	dem	Nicaraguan	尼加拉瓜人	
+NATION	145	short		巴拿馬	遊戲用英文國名查找，name 保留英文
+NATION	145	dem	Panamanian	巴拿馬人	
+NATION	151	short		波多黎各	遊戲用英文國名查找，name 保留英文
+NATION	151	dem	Puerto Rican	波多黎各人	
+NATION	158	name	St. Lucia	聖露西亞	
+NATION	158	dem	St. Lucian	聖露西亞人	
+NATION	160	name	Saint-Pierre & Miquelon	聖皮埃與密克隆群島	
+NATION	160	dem	Saint-Pierrais	聖皮埃與密克隆群島人	
+NATION	180	name	St. Kitts & Nevis	聖克里斯多福及尼維斯	
+NATION	180	dem	Kittitian	聖克里斯多福及尼維斯人	
+NATION	181	name	St. Vincent & The Grenadines	聖文森及格瑞那丁	
+NATION	181	dem	Vincentian	聖文森及格瑞那丁人	
+NATION	197	name	Trinidad & Tobago	千里達及托巴哥	
+NATION	197	dem	Trinidadian	千里達及托巴哥人	
+NATION	202	short		美屬維京群島	遊戲用英文國名查找，name 保留英文
+NATION	202	dem	Virgin Islander	美屬維京群島人	
+NATION	206	short	United States	美國	遊戲用英文國名查找，name 保留英文
+NATION	206	dem	American	美國人	
+STATE	118	name	New York	紐約州	
+STATE	119	name	California	加利福尼亞州	
+STATE	120	name	Illinois	伊利諾州	
+STATE	121	name	Texas	德克薩斯州	
+STATE	122	name	Pennsylvania	賓夕法尼亞州	
+STATE	123	name	Arizona	亞利桑那州	
+STATE	124	name	Michigan	密西根州	
+STATE	125	name	Florida	佛羅里達州	
+STATE	126	name	Indiana	印第安納州	
+STATE	127	name	Ohio	俄亥俄州	
+STATE	128	name	Tennessee	田納西州	
+STATE	129	name	Maryland	馬里蘭州	
+STATE	130	name	North Carolina	北卡羅來納州	
+STATE	131	name	Wisconsin	威斯康辛州	
+STATE	132	name	Massachusetts	麻薩諸塞州	
+STATE	133	name	Washington	華盛頓州	
+STATE	134	name	Colorado	科羅拉多州	
+STATE	135	name	District of Columbia	華盛頓哥倫比亞特區	
+STATE	136	name	Oregon	奧勒岡州	
+STATE	137	name	Nevada	內華達州	
+STATE	138	name	Oklahoma	奧克拉荷馬州	
+STATE	139	name	New Mexico	新墨西哥州	
+STATE	140	name	Louisiana	路易斯安那州	
+STATE	141	name	Virginia	維吉尼亞州	
+STATE	142	name	Missouri	密蘇里州	
+STATE	143	name	Georgia	喬治亞州	
+STATE	144	name	Nebraska	內布拉斯加州	
+STATE	145	name	Hawaii	夏威夷州	
+STATE	146	name	Minnesota	明尼蘇達州	
+STATE	147	name	Kansas	堪薩斯州	
+STATE	148	name	New Jersey	紐澤西州	
+STATE	149	name	Alaska	阿拉斯加州	
+STATE	150	name	Kentucky	肯塔基州	
+STATE	151	name	Alabama	阿拉巴馬州	
+STATE	152	name	Iowa	愛荷華州	
+STATE	153	name	Idaho	愛達荷州	
+STATE	154	name	Arkansas	阿肯色州	
+STATE	155	name	Utah	猶他州	
+STATE	156	name	Rhode Island	羅德島州	
+STATE	157	name	Mississippi	密西西比州	
+STATE	158	name	South Dakota	南達科他州	
+STATE	159	name	Connecticut	康乃狄克州	
+STATE	160	name	South Carolina	南卡羅萊納州	
+STATE	161	name	New Hampshire	新罕布夏州	
+STATE	162	name	Montana	蒙大拿州	
+STATE	163	name	North Dakota	北達科他州	
+STATE	164	name	Delaware	德拉瓦州	
+STATE	165	name	Maine	緬因州	
+STATE	166	name	Wyoming	懷俄明州	
+STATE	167	name	West Virginia	西維吉尼亞州	
+STATE	168	name	Vermont	佛蒙特州	
+NATION	231	name	Curaçao	庫拉索	
+NATION	231	dem	Curaçaoan	庫拉索人	
+NATION	232	name	Sint Maarten	荷屬聖馬丁	
+NATION	232	dem	Sint Maartener	荷屬聖馬丁人	
+NATION	235	name	Montserrat	蒙哲臘	
+NATION	235	dem	Montserratian	蒙哲臘人	
+NATION	236	name	Turks & Caicos	土克斯及開科斯群島	
+NATION	236	dem	Turks & Caicos Islander	土克斯及開科斯群島人	
+NATION	243	name	Saint-Barthélemy	聖巴瑟米	
+NATION	243	dem	Saint-Barthais	聖巴瑟米人	
+NATION	244	name	Saint-Martin	聖馬丁島	
+NATION	244	dem	Saint-Martinnais	聖馬丁島人	
+NATION	250	name	Greenland	格陵蘭	
+NATION	250	dem	Greenlander	格陵蘭人	
+NATION	4	name	American Samoa	美屬薩摩亞	
+NATION	4	dem	American Samoan	美屬薩摩亞人	
+NATION	12	short		澳洲	遊戲用英文國名查找，name 保留英文
+NATION	12	dem	Australian	澳洲人	
+NATION	46	name	Cook Islands	庫克群島	
+NATION	46	dem	Cook Islander	庫克群島人	
+NATION	68	name	Fiji	斐濟	
+NATION	68	dem	Fijian	斐濟人	
+NATION	134	name	New Caledonia	新喀里多尼亞	
+NATION	134	dem	New Caledonian	新喀里多尼亞人	
+NATION	135	name	New Zealand	紐西蘭	
+NATION	135	dem	New Zealander	紐西蘭人	
+NATION	146	name	Papua New Guinea	巴布亞紐幾內亞	
+NATION	146	dem	Papuan	巴布亞紐幾內亞人	
+NATION	161	name	Samoa	薩摩亞	
+NATION	161	dem	Samoan	薩摩亞人	
+NATION	174	name	Solomon Islands	索羅門群島	
+NATION	174	dem	Solomon Islander	索羅門群島人	
+NATION	188	name	Tahiti & French Polynesia	大溪地與法屬玻里尼西亞	
+NATION	188	dem	Tahitian	大溪地人	
+NATION	196	name	Tonga	東加	
+NATION	196	dem	Tongan	東加人	
+NATION	209	name	Vanuatu	萬那杜	
+NATION	209	dem	Ni-Vanuatu	萬那杜人	
+NATION	213	name	Wallis & Futuna	瓦利斯與富圖那	
+NATION	213	dem	Wallisian	瓦利斯與富圖那人	
+NATION	217	name	Kiribati	吉里巴斯	
+NATION	217	dem	I-Kiribati	吉里巴斯人	
+NATION	219	name	Palau	帛琉	
+NATION	219	dem	Palauan	帛琉人	
+NATION	220	name	Marshall Islands	馬紹爾群島	
+NATION	220	dem	Marshallean	馬紹爾群島人	
+NATION	221	name	Tuvalu	吐瓦魯	
+NATION	221	dem	Tuvalean	吐瓦魯人	
+NATION	222	name	Micronesia	密克羅尼西亞	
+NATION	222	dem	Micronesian	密克羅尼西亞人	
+NATION	226	name	Nauru	諾魯	
+NATION	226	dem	Nauruan	諾魯人	
+NATION	229	name	Northern Marianas	北馬利安納群島	
+NATION	229	dem	Northern Marianan	北馬利安納群島人	
+NATION	239	name	Rapa Nui	復活島	
+NATION	239	dem	Easter Islander	復活島人	
+NATION	251	name	Niue	紐埃島	
+NATION	251	dem	Niuean	紐埃島人	
+NATION	252	name	Tokelau	托克勞群島	
+NATION	252	dem	Tokelauan	托克勞群島人	
+NATION	9	name	Argentina	阿根廷	
+NATION	9	dem	Argentine	阿根廷人	
+NATION	25	name	Bolivia	玻利維亞	
+NATION	25	dem	Bolivian	玻利維亞人	
+NATION	28	short		巴西	遊戲用英文國名查找，name 保留英文
+NATION	28	dem	Brazilian	巴西人	
+NATION	41	name	Chile	智利	
+NATION	41	dem	Chilean	智利人	
+NATION	44	short		哥倫比亞	遊戲用英文國名查找，name 保留英文
+NATION	44	dem	Colombian	哥倫比亞人	
+NATION	58	name	Ecuador	厄瓜多	
+NATION	58	dem	Ecuadoran	厄瓜多人	
+NATION	147	name	Paraguay	巴拉圭	
+NATION	147	dem	Paraguayan	巴拉圭人	
+NATION	148	name	Peru	秘魯	
+NATION	148	dem	Peruvian	秘魯人	
+NATION	183	name	Suriname	蘇利南	
+NATION	183	dem	Surinamer	蘇利南人	
+NATION	207	name	Uruguay	烏拉圭	
+NATION	207	dem	Uruguayan	烏拉圭人	
+NATION	210	short		委內瑞拉	遊戲用英文國名查找，name 保留英文
+NATION	210	dem	Venezuelan	委內瑞拉人	
+NATION	242	name	Falkland Islands	福克蘭群島	
+NATION	242	dem	Falkland Islander	福克蘭群島人	
+REGION	1	name	US REGION: East Coast	美國地區：東海岸	
+REGION	2	name	US REGION: New England	美國地區：新英格蘭	
+REGION	3	name	US REGION: Northeast	美國地區：東北	
+REGION	4	name	US REGION: Mid-Atlantic	美國地區：大西洋中部	
+REGION	5	name	US REGION: South Atlantic	美國地區：南大西洋	
+REGION	6	name	US REGION: Southeast	美國地區：東南	
+REGION	8	name	US REGION: Gulf Coast	美國地區：墨西哥灣沿岸	
+REGION	9	name	US REGION: Delta	美國地區：三角洲	
+REGION	7	name	US REGION: Appalachia	美國地區：阿巴拉契亞	
+REGION	11	name	US REGION: Great Lakes	美國地區：五大湖	
+REGION	10	name	US REGION: Central	美國地區：中部	
+REGION	12	name	US REGION: Midwest	美國地區：中西部	
+REGION	13	name	US REGION: Upper Midwest	美國地區：上中西部	
+REGION	14	name	US REGION: Great Plains	美國地區：大平原	
+REGION	18	name	US REGION: Southwest	美國地區：西南	
+REGION	19	name	US REGION: Desert Southwest	美國地區：西南沙漠	
+REGION	15	name	US REGION: Rocky Mountains	美國地區：落基山脈	
+REGION	16	name	US REGION: Pacific Northwest	美國地區：太平洋西北地區	
+REGION	17	name	US REGION: Far West	美國地區：遠西部	
+REGION	20	name	US REGION: West Coast	美國地區：西海岸	
+REGION	81	name	US STATE: Alabama	美國州：阿拉巴馬州	
+REGION	82	name	US STATE: Alaska	美國州：阿拉斯加州	
+REGION	83	name	US STATE: Arizona	美國州：亞利桑那州	
+REGION	84	name	US STATE: Arkansas	美國州：阿肯色州	
+REGION	85	name	US STATE: California	美國州：加利福尼亞州	
+REGION	86	name	US STATE: Colorado	美國州：科羅拉多州	
+REGION	87	name	US STATE: Connecticut	美國州：康乃狄克州	
+REGION	88	name	US STATE: Delaware	美國州：德拉瓦州	
+REGION	89	name	US STATE: Florida	美國州：佛羅里達州	
+REGION	90	name	US STATE: Georgia	美國州：喬治亞州	
+REGION	91	name	US STATE: Hawaii	美國州：夏威夷州	
+REGION	92	name	US STATE: Idaho	美國州：愛達荷州	
+REGION	93	name	US STATE: Illinois	美國州：伊利諾州	
+REGION	94	name	US STATE: Indiana	美國州：印第安納州	
+REGION	95	name	US STATE: Iowa	美國州：愛荷華州	
+REGION	96	name	US STATE: Kansas	美國州：堪薩斯州	
+REGION	97	name	US STATE: Kentucky	美國州：肯塔基州	
+REGION	98	name	US STATE: Louisiana	美國州：路易斯安那州	
+REGION	99	name	US STATE: Maine	美國州：緬因州	
+REGION	100	name	US STATE: Maryland	美國州：馬里蘭州	
+REGION	101	name	US STATE: Massachusetts	美國州：麻薩諸塞州	
+REGION	102	name	US STATE: Michigan	美國州：密西根州	
+REGION	103	name	US STATE: Minnesota	美國州：明尼蘇達州	
+REGION	104	name	US STATE: Mississippi	美國州：密西西比州	
+REGION	105	name	US STATE: Missouri	美國州：密蘇里州	
+REGION	106	name	US STATE: Montana	美國州：蒙大拿州	
+REGION	107	name	US STATE: Nebraska	美國州：內布拉斯加州	
+REGION	108	name	US STATE: Nevada	美國州：內華達州	
+REGION	109	name	US STATE: New Hampshire	美國州：新罕布夏州	
+REGION	110	name	US STATE: New Jersey	美國州：紐澤西州	
+REGION	111	name	US STATE: New Mexico	美國州：新墨西哥州	
+REGION	112	name	US STATE: New York	美國州：紐約州	
+REGION	113	name	US STATE: North Carolina	美國州：北卡羅來納州	
+REGION	114	name	US STATE: North Dakota	美國州：北達科他州	
+REGION	115	name	US STATE: Ohio	美國州：俄亥俄州	
+REGION	116	name	US STATE: Oklahoma	美國州：奧克拉荷馬州	
+REGION	117	name	US STATE: Oregon	美國州：奧勒岡州	
+REGION	118	name	US STATE: Pennsylvania	美國州：賓夕法尼亞州	
+REGION	119	name	US STATE: Rhode Island	美國州：羅德島州	
+REGION	120	name	US STATE: South Carolina	美國州：南卡羅萊納州	
+REGION	121	name	US STATE: South Dakota	美國州：南達科他州	
+REGION	122	name	US STATE: Tennessee	美國州：田納西州	
+REGION	123	name	US STATE: Texas	美國州：德克薩斯州	
+REGION	124	name	US STATE: Utah	美國州：猶他州	
+REGION	125	name	US STATE: Vermont	美國州：佛蒙特州	
+REGION	126	name	US STATE: Virginia	美國州：維吉尼亞州	
+REGION	127	name	US STATE: Washington	美國州：華盛頓州	
+REGION	128	name	US STATE: West Virginia	美國州：西維吉尼亞州	
+REGION	129	name	US STATE: Wisconsin	美國州：威斯康辛州	
+REGION	130	name	US STATE: Wyoming	美國州：懷俄明州	
+REGION	230	name	US TERRITORY: District of Columbia	美國領土：哥倫比亞特區	
+REGION	231	name	US TERRITORY: American Samoa	美國領土：美屬薩摩亞	
+REGION	232	name	US TERRITORY: Guam	美國領土：關島	
+REGION	233	name	US TERRITORY: Northern Mariana Islands	美國領土：北馬利安納群島	
+REGION	234	name	US TERRITORY: Puerto Rico	美國領土：波多黎各	
+REGION	235	name	US TERRITORY: Virgin Islands	美國領土：美屬維京群島	
+REGION	23	name	INTER-CONTINENTAL: USA / Territories	洲際：美國/領土	
+REGION	59	name	INTER-CONTINENTAL: USA / Canada / Territories	洲際：美國/加拿大/領土	
+REGION	21	name	USA & CANADA: All of USA + Canada	美加地區：所有的美國+加拿大	
+REGION	24	name	USA & CANADA: East	美加地區：東部	
+REGION	25	name	USA & CANADA: West	美加地區：西部	
+REGION	33	name	USA & CANADA: Border	美加地區：邊境	
+REGION	26	name	USA & CANADA: Eastern Border	美加地區：東部邊境	
+REGION	27	name	USA & CANADA: Central Border	美加地區：中部邊境	
+REGION	28	name	USA & CANADA: Western Border	美加地區：西部邊境	
+REGION	29	name	USA & CANADA: All of Canada + Alaska	美加地區：所有加拿大+阿拉斯加	
+REGION	30	name	CANADIAN REGION: Maritimes	加拿大地區：濱海省份	
+REGION	31	name	CANADIAN REGION: Eastern	加拿大地區：東部	
+REGION	32	name	CANADIAN REGION: Western	加拿大地區：西部	
+REGION	141	name	CANADIAN REGION: Territories	加拿大地區：領土	
+REGION	131	name	CANADIAN PROVINCE: Alberta	加拿大省：亞伯達省	
+REGION	132	name	CANADIAN PROVINCE: British Columbia	加拿大省：英屬哥倫比亞省	
+REGION	133	name	CANADIAN PROVINCE: Manitoba	加拿大省：曼尼托巴省	
+REGION	134	name	CANADIAN PROVINCE: New Brunswick	加拿大省：新布藍茲維省	
+REGION	135	name	CANADIAN PROVINCE: Newfoundland & Labrador	加拿大省：紐芬蘭與拉布拉多省	
+REGION	136	name	CANADIAN PROVINCE: Nova Scotia	加拿大省：新斯科細亞省	
+REGION	137	name	CANADIAN PROVINCE: Ontario	加拿大省：安大略省	
+REGION	138	name	CANADIAN PROVINCE: Prince Edward Island	加拿大省：愛德華王子島省	
+REGION	139	name	CANADIAN PROVINCE: Québec	加拿大省：魁北克省	
+REGION	140	name	CANADIAN PROVINCE: Saskatchewan	加拿大省：薩克其萬省	
+REGION	236	name	CANADIAN TERRITORY: Northwest Territories	加拿大領土：西北地區	
+REGION	237	name	CANADIAN TERRITORY: Nunavut	加拿大領土：努納福特地區	
+REGION	238	name	CANADIAN TERRITORY: Yukon Territory	加拿大領土：育空地區	
+REGION	34	name	USA & MEXICO: All of USA + Mexico	美墨地區：所有美國+墨西哥	
+REGION	35	name	USA & MEXICO: Border	美墨地區：邊境	
+REGION	36	name	AMERICAS: USA / Canada / Mexico	美洲：美國/加拿大/墨西哥	
+REGION	37	name	AMERICAS: USA / Canada / Mexico / Puerto Rico	美洲：美國/加拿大/墨西哥/波多黎各	
+REGION	22	name	AMERICAS: USA / Canada / Puerto Rico	美洲：美國/加拿大/波多黎各	
+REGION	38	name	AMERICAS: North America	美洲：北美洲	
+REGION	39	name	AMERICAS: West Indies	美洲：西印度群島	
+REGION	73	name	AMERICAS: Caribbean	美洲：加勒比地區	
+REGION	40	name	AMERICAS: Central America	美洲：中美洲	
+REGION	41	name	AMERICAS: South America	美洲：南美洲	
+REGION	42	name	AMERICAS: Latin America	美洲：拉丁美洲	
+REGION	43	name	AMERICAS: Western Hemisphere	美洲：西半球	
+REGION	44	name	EUROPE: Europe at-Large	歐洲：全歐洲	
+REGION	74	name	EUROPE: United Kingdom	歐洲：英國	
+REGION	47	name	EUROPE: Western Europe	歐洲：西歐	
+REGION	48	name	EUROPE: Northern Europe	歐洲：北歐	
+REGION	49	name	EUROPE: Southern Europe	歐洲：南歐	
+REGION	46	name	EUROPE: Eastern Europe	歐洲：東歐	
+REGION	64	name	INTER-CONTINENTAL: Anglosphere	洲際：英語圈	
+REGION	65	name	INTER-CONTINENTAL: The Commonwealth	洲際：大英國協	
+REGION	60	name	INTER-CONTINENTAL: Trans-Atlantic	洲際：跨大西洋	
+REGION	72	name	INTER-CONTINENTAL: Dutch Territories	洲際：荷蘭領土	
+REGION	63	name	INTER-CONTINENTAL: Mediterranean	洲際：地中海	
+REGION	45	name	INTER-CONTINENTAL: Eurasia	洲際：歐亞大陸	
+REGION	142	name	INTER-CONTINENTAL: Former Soviet Union	洲際：前蘇聯	
+REGION	71	name	INTER-CONTINENTAL: Arab World	洲際：阿拉伯世界	
+REGION	56	name	AFRICA: Africa at-Large	非洲：全非洲	
+REGION	57	name	AFRICA: Northern Africa	非洲：北非	
+REGION	58	name	AFRICA: Sub-Saharan Africa	非洲：撒哈拉以南非洲	
+REGION	50	name	ASIA: Asia at-Large	亞洲：全亞洲	
+REGION	55	name	ASIA: Middle East	亞洲：中東	
+REGION	54	name	ASIA: South & Central Asia	亞洲：南亞與中亞	
+REGION	53	name	ASIA: Southeast Asia	亞洲：東南亞	
+REGION	52	name	ASIA: East Asia	亞洲：東亞	
+REGION	51	name	ASIA: Far East	亞洲：遠東	
+REGION	62	name	INTER-CONTINENTAL: Oceania	洲際：大洋洲	
+REGION	61	name	INTER-CONTINENTAL: Pacific Rim	洲際：太平洋周邊	
+REGION	75	name	INTER-CONTINENTAL: Southern Hemisphere	洲際：南半球	
+REGION	80	name	INTER-CONTINENTAL: World (All Nations)	洲際：世界(所有國家)	
+REGION	239	name	INTER-CONTINENTAL: DSL Qualified	洲際：多明尼加夏季聯盟適用	
